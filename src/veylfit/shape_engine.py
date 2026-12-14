@@ -7,6 +7,7 @@ from zipfile import ZipFile, ZIP_DEFLATED
 import hashlib
 import json
 import math
+import os
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -208,7 +209,11 @@ def build(s=Settings(), validate=True):
 
 
 def font(size):
-    return ImageFont.truetype('C:/Windows/Fonts/msyh.ttc',size)
+    directory = Path(os.environ.get('SystemRoot', '')) / 'Fonts'
+    for name in ('msyh.ttc', 'msyh.ttf', 'simsun.ttc'):
+        if (directory/name).is_file():
+            return ImageFont.truetype(str(directory/name), size)
+    return ImageFont.truetype('msyh.ttc', size)
 
 
 def preview(body, size=(880,700), region=None):

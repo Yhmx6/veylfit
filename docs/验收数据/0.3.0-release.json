@@ -1,0 +1,100 @@
+{
+  "version": "0.3.0",
+  "date_local": "2026-12-15",
+  "platform": "Windows 10 x64, build 19045",
+  "scope": "synthetic workflow and packaging on one Windows machine",
+  "python": "3.12.16",
+  "webview2_runtime": "159.0.4402.55",
+  "inno_setup": "6.7.3",
+  "unit": {
+    "measurements": 4,
+    "studio": 5,
+    "passed": 9,
+    "failed": 0
+  },
+  "desktop": {
+    "synthetic_self_test": true,
+    "embedded_webview_started": true,
+    "classic_entry": true,
+    "isolated_python_environment": true,
+    "local_cutout_runtime": true,
+    "catalogue_size": 29,
+    "reviewed_resources": 71,
+    "shell_files": 7
+  },
+  "workflows": {
+    "synthetic_legacy_reopens": [
+      ".veylfit-person",
+      ".fitlogic",
+      ".veylfit"
+    ],
+    "outfit_export_images": 3,
+    "outfit_export_total_files": 6,
+    "result_review_and_reopen": true,
+    "original_recall": true,
+    "repeat_check": true,
+    "preview_swap_and_compare": true,
+    "example_guide_export": true,
+    "display_viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        970,
+        620
+      ],
+      [
+        390,
+        720
+      ]
+    ]
+  },
+  "packaging": {
+    "separate_install_exit": 0,
+    "separate_uninstall_exit": 0,
+    "isolated_registration_removed": true,
+    "isolated_directory_removed": true,
+    "external_test_file_unchanged": true,
+    "previous_install_untouched_during_isolated_check": true,
+    "regular_upgrade_from": "0.2.1",
+    "regular_upgrade_exit": 0,
+    "post_upgrade_version": "0.3.0",
+    "upgraded_webview_started": true,
+    "checked_start_menu_links": 3,
+    "distribution_files_checked": 130,
+    "third_party_notice_files": 101
+  },
+  "downloads": [
+    {
+      "name": "Veylfit-Setup-0.3.0-windows-x64.exe",
+      "bytes": 100218121,
+      "sha256": "2a949860c22c7d1e757fc06b40df2a3191d3eb0678da197ebe1afa8888c662a6"
+    },
+    {
+      "name": "Veylfit-Guide-0.3.0.html",
+      "bytes": 3284883,
+      "sha256": "653c050e60c3911f3d53b30c36ed1983102c168b53f61d7eac43a5d59d3e27b3"
+    }
+  ],
+  "demo": {
+    "url": "https://yhmx6.github.io/veylfit/",
+    "http_status": 200,
+    "branch": "codex/veylfit-demo",
+    "commit": "68f7c46c3d156f5ca839edc54c80950d4dfb543d",
+    "sha256": "8f7386643fb6872732932b2209fbdce157ab04b697f50e1059d6855abdb5dbd5",
+    "same_as_local": true,
+    "comparison_download": true
+  },
+  "code_signed": false,
+  "external_image_generation_used": false,
+  "private_user_data_used": false,
+  "assessments_deferred": [
+    "long-running stability",
+    "high-volume tests",
+    "multi-device compatibility",
+    "real-user likeness",
+    "real-garment fidelity",
+    "size accuracy"
+  ]
+}

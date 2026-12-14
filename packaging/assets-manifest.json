@@ -34,5 +34,253 @@
   "pose_assets/pose.task": {
     "sha256": "4eaa5eb7a98365221087693fcc286334cf0858e2eb6e15b506aa4a7ecdcec4ad",
     "bytes": 9398198
+  },
+  "studio_assets/Veylfit.ico": {
+    "sha256": "fa0daa2aa9af70b227fc65ad97d1f62006b29e884a29cfb75637aff149b1dca5",
+    "bytes": 23645
+  },
+  "studio_assets/examples.json": {
+    "sha256": "645f1d97160a5806aa60d84541765b6631bf137644cc22eaf831474e714ee59e",
+    "bytes": 8199
+  },
+  "studio_assets/u2netp.onnx": {
+    "sha256": "309c8469258dda742793dce0ebea8e6dd393174f89934733ecc8b14c76f4ddd8",
+    "bytes": 4574861
+  },
+  "studio_assets/pieces/counter-jacket.webp": {
+    "sha256": "6762ed1ad5d96f21abf107dbaa01a0ffe0af8edc5ce8f2c26494986d6603a0c9",
+    "bytes": 206684
+  },
+  "studio_assets/pieces/counter-trench.webp": {
+    "sha256": "28848aa18ae893562eb36e0b89260a779444295a43b45859707f3003387f02ed",
+    "bytes": 48148
+  },
+  "studio_assets/pieces/counter-blazer.webp": {
+    "sha256": "20303348a0c0310d7966181806766fe4ec441171feda86de2741a9fd52a810a0",
+    "bytes": 42102
+  },
+  "studio_assets/pieces/counter-denim.webp": {
+    "sha256": "8b2d2c326153a232c8a0e89e2e8e5260c74231ceea2b3a9f121b78f75d9bbc56",
+    "bytes": 49230
+  },
+  "studio_assets/pieces/counter-field.webp": {
+    "sha256": "e5d87a03d186030ef87feb7e71f7731d05fa08ebddc08786fc92c56dcdd3d7dd",
+    "bytes": 47498
+  },
+  "studio_assets/pieces/counter-cardigan.webp": {
+    "sha256": "ea5525cf36b11c54cb7297f158a3812ffe0a7a17845a384f42928fa2fa8c863d",
+    "bytes": 41896
+  },
+  "studio_assets/pieces/counter-tee.webp": {
+    "sha256": "811c4977fce0fc5200c814c0cc4db0e15ece0b34598f48357795421fcd0196eb",
+    "bytes": 73954
+  },
+  "studio_assets/pieces/counter-pants.webp": {
+    "sha256": "00a7b9d3380e1b17e15896376d4e3cd1bbf8333e32f41cc96613c80e189aa145",
+    "bytes": 236546
+  },
+  "studio_assets/pieces/counter-loafers.webp": {
+    "sha256": "205f3dc8642b013187a97e1d6414c82b9d4bcbd88cde1493b6ada84d5087bca2",
+    "bytes": 97682
+  },
+  "studio_assets/pieces/counter-bag.webp": {
+    "sha256": "78ebe69d09f9e2971609dd3b8dee25b9bbf744d5f1bfc4ff5ccf1d0dc0f8adc8",
+    "bytes": 86116
+  },
+  "studio_assets/pieces/daily-cardi.webp": {
+    "sha256": "0d879dd6cbc7866ca87b303194453c64e8aec0f87ea9d5946b77b59591d0fa5f",
+    "bytes": 50386
+  },
+  "studio_assets/pieces/daily-tank.webp": {
+    "sha256": "61d78c9a59c86954deab517d8b3b7e899e1ed04dcf72fd366daac6bdd2bd752b",
+    "bytes": 29124
+  },
+  "studio_assets/pieces/daily-jeans.webp": {
+    "sha256": "481024df346d1257479d4373491100cb78f3fc3b963fca147aaa122b85ddcfea",
+    "bytes": 103916
+  },
+  "studio_assets/pieces/daily-tee.webp": {
+    "sha256": "6e3fadd0e670a9b3c72f5b82214f72567c0f1f452f353605c8b7c5542d45b3dc",
+    "bytes": 22934
+  },
+  "studio_assets/pieces/daily-shirt.webp": {
+    "sha256": "dfe2f8337864ad72a99276af2ad4c57342f2236110e01a23f59786b09e60b3d7",
+    "bytes": 27686
+  },
+  "studio_assets/pieces/daily-skirt.webp": {
+    "sha256": "f2416d569874ab6a9b3bb780710dddefc348678dc4a5ec6e17ac5230471efb54",
+    "bytes": 28096
+  },
+  "studio_assets/pieces/daily-pants.webp": {
+    "sha256": "40f615ae088284305d6cccf5c393dafbeda379ce139216face3175b62cd2298a",
+    "bytes": 32576
+  },
+  "studio_assets/pieces/daily-dress.webp": {
+    "sha256": "b55dfa31eba488515b2000593bc6d41e87de79bcca6e14aca718cf5521534beb",
+    "bytes": 30982
+  },
+  "studio_assets/pieces/daily-striped.webp": {
+    "sha256": "737762d83b7e6a81f65e9824b92cda05299ef25ad3b8efa21e5c8e31b752041c",
+    "bytes": 20416
+  },
+  "studio_assets/pieces/daily-bag.webp": {
+    "sha256": "66f2940081d6c17578f605106acf56092cb5441d67d45052766a3a0a45877fee",
+    "bytes": 46642
+  },
+  "studio_assets/pieces/daily-shoes.webp": {
+    "sha256": "b8c9ec6b692cfb2b8fc7edd0e345d076098438a6ecf5c91f8dd1912dedf600fb",
+    "bytes": 50774
+  },
+  "studio_assets/pieces/daily-sneaker.webp": {
+    "sha256": "103b5adb289d8589038d25d6900215d5508e4cc3476b5bc367a1e80e528050f5",
+    "bytes": 23358
+  },
+  "studio_assets/pieces/lookbook-field.webp": {
+    "sha256": "5d75a8987d9ef41f2b8ead52b7bd0ccd8d9d45086a555b93ea286b8d287d8848",
+    "bytes": 119132
+  },
+  "studio_assets/pieces/lookbook-blazer.webp": {
+    "sha256": "d673fb86c72aebf291864f067e4ccb338fe6b9d4e25ccd99eb69c7f6299d70aa",
+    "bytes": 109592
+  },
+  "studio_assets/pieces/lookbook-knit.webp": {
+    "sha256": "639caf28ce51f34be16f837c9a4c0d3490f085e63fff9c864e5489190a1e0113",
+    "bytes": 44654
+  },
+  "studio_assets/pieces/lookbook-shirt.webp": {
+    "sha256": "6fcd84481ebb06bbfc1d2853105efb3f230fdef5f2957f621a59bf948152176a",
+    "bytes": 46330
+  },
+  "studio_assets/pieces/lookbook-jeans.webp": {
+    "sha256": "0da4fb452a0a35ffa0e07100ab6aafa2d158ec8c65f46c5047da2dd4dfa96831",
+    "bytes": 197004
+  },
+  "studio_assets/pieces/lookbook-cap.webp": {
+    "sha256": "037f5df8b8c86f54e2613e159ec44221cadac407cac7bfdb272afb57cb860304",
+    "bytes": 36228
+  },
+  "studio_assets/pieces/lookbook-pair.webp": {
+    "sha256": "e9e72372cf05f06ff872b1bf1873717c6de446724b428f766d4ad0717b600a82",
+    "bytes": 24902
+  },
+  "studio_assets/pieces/counter-jacket.webp.json": {
+    "sha256": "c2f486146230a89a1a0b6c6189115f7c3fe5fe4fce48059af34b13c9abe64cd8",
+    "bytes": 145
+  },
+  "studio_assets/pieces/counter-trench.webp.json": {
+    "sha256": "f8cdeeb32bcb48b96e0a645a3151149a3c1df4ffe0fc8965aef5f5b687b22eb1",
+    "bytes": 145
+  },
+  "studio_assets/pieces/counter-blazer.webp.json": {
+    "sha256": "239e62e1f0c1af6cf76c5414c5546d6d69297e5ffdd1b658d54d0cad729c374d",
+    "bytes": 145
+  },
+  "studio_assets/pieces/counter-denim.webp.json": {
+    "sha256": "0eacd9206dc03f3834f7793413b27befa4f77516d9ff5166a85b0e95de3226fd",
+    "bytes": 144
+  },
+  "studio_assets/pieces/counter-field.webp.json": {
+    "sha256": "a6eaa0069d61a289f259c97a10ba3609e4b6def529202358a0ae522e9a0d033d",
+    "bytes": 144
+  },
+  "studio_assets/pieces/counter-cardigan.webp.json": {
+    "sha256": "0d718dffe61c273f5600863da7ae7811dd3e2917710ccf14e553958e81e51d81",
+    "bytes": 147
+  },
+  "studio_assets/pieces/counter-tee.webp.json": {
+    "sha256": "d58303730da78aec6b7be816e24bfb5735a6d08440198a8f3ca3829f0dc34ef9",
+    "bytes": 142
+  },
+  "studio_assets/pieces/counter-pants.webp.json": {
+    "sha256": "be0cce3cf1b2c53cd2c8b77bcd6d06b1918a8b1fd9bc2c570297588ff774d06a",
+    "bytes": 144
+  },
+  "studio_assets/pieces/counter-loafers.webp.json": {
+    "sha256": "53e650a348d3cbb663b3dbdd157cc12e00b9c34487af4a0f3ef13c7161cf1a6e",
+    "bytes": 146
+  },
+  "studio_assets/pieces/counter-bag.webp.json": {
+    "sha256": "9afa401a36192122f078a0c04f9d105c402a22aab1fa32e19d0f6dceef50df0e",
+    "bytes": 142
+  },
+  "studio_assets/pieces/daily-cardi.webp.json": {
+    "sha256": "a49c01bcd4c8769ac36835e757bb892069be82ea9b923f906e3eac40229a413e",
+    "bytes": 142
+  },
+  "studio_assets/pieces/daily-tank.webp.json": {
+    "sha256": "754dfca8e1e546fae45d61fe8831b5074e4dcc6e1324c4d91e2979e5c002ec23",
+    "bytes": 141
+  },
+  "studio_assets/pieces/daily-jeans.webp.json": {
+    "sha256": "59b63eb3221c6e0b0bd3aa694fb0c684926f41ddc18fc8a0430e57ee972a7a85",
+    "bytes": 142
+  },
+  "studio_assets/pieces/daily-tee.webp.json": {
+    "sha256": "18aa6edf06d32afa10eb277cc0f4ac9ed43db71d5ad4b0f2015f2b1ea43abd60",
+    "bytes": 140
+  },
+  "studio_assets/pieces/daily-shirt.webp.json": {
+    "sha256": "484955f2c30672b015b5370a2debaab10639b3d4aaad2f00fa6cbafc45883f36",
+    "bytes": 142
+  },
+  "studio_assets/pieces/daily-skirt.webp.json": {
+    "sha256": "8b64368def8b0f3102445766c3e6472fb80fc167485b91a075c6b989968527e3",
+    "bytes": 142
+  },
+  "studio_assets/pieces/daily-pants.webp.json": {
+    "sha256": "0407b18561e928f0f56bf8df27f3b9c4cffd8570de3671c47ef50d504d36a0f5",
+    "bytes": 142
+  },
+  "studio_assets/pieces/daily-dress.webp.json": {
+    "sha256": "da9770c7aee923a5adc1aa27a3a13d5a9e7aaa578dcc253e517d01944b58c95e",
+    "bytes": 142
+  },
+  "studio_assets/pieces/daily-striped.webp.json": {
+    "sha256": "c7ed1a80deeeecd7e91d8687191794aed553105191626300575ef840c7ff371c",
+    "bytes": 144
+  },
+  "studio_assets/pieces/daily-bag.webp.json": {
+    "sha256": "08e3dff0d6fd06393794f43ba8338a5da3bd3516a14a0cb2e51aeb5f556869b5",
+    "bytes": 140
+  },
+  "studio_assets/pieces/daily-shoes.webp.json": {
+    "sha256": "10d020b5581ab696807a4f0f4fefa36726d31fed1fb606fc5035079f652c196b",
+    "bytes": 142
+  },
+  "studio_assets/pieces/daily-sneaker.webp.json": {
+    "sha256": "fb3b6aa623c1f78ffefa358e931ca43bb286a9efe1b89c2a7bb771836ee827e9",
+    "bytes": 144
+  },
+  "studio_assets/pieces/lookbook-field.webp.json": {
+    "sha256": "991c62262afeb180f7a41080dccdfb4f5f671a91787d89e8ee788da25ca042b1",
+    "bytes": 145
+  },
+  "studio_assets/pieces/lookbook-blazer.webp.json": {
+    "sha256": "f4d31e99e7690c836381c9846a863b540eda88f1dd10a1bb24febad1c89ff87f",
+    "bytes": 146
+  },
+  "studio_assets/pieces/lookbook-knit.webp.json": {
+    "sha256": "5d19c65eb2f0bef5f997118216e5897e5c2ba24bf690b14c5cd1890513acfe58",
+    "bytes": 144
+  },
+  "studio_assets/pieces/lookbook-shirt.webp.json": {
+    "sha256": "28a71cdd0b79f98abd57f5c0f27e31dc62471adbff3988abdfaa191660c4a89d",
+    "bytes": 145
+  },
+  "studio_assets/pieces/lookbook-jeans.webp.json": {
+    "sha256": "8979c7a0a7e092a810c211cdabc9ab77969f363d1482f6154d5e05627a4fb347",
+    "bytes": 145
+  },
+  "studio_assets/pieces/lookbook-cap.webp.json": {
+    "sha256": "e6dfeaa8fca309ba7c889eca3d93b902d1cd8192199841bed6140ad374d85f29",
+    "bytes": 143
+  },
+  "studio_assets/pieces/lookbook-pair.webp.json": {
+    "sha256": "9ee4db75f7fac53a8d727fe126802a66f349f5ce4028b3f46812803d9e360d35",
+    "bytes": 144
+  },
+  "studio_assets/veylfit-display.woff2": {
+    "sha256": "55177012226d2ac3952bb7f019851c32569dbb02ad65111309f2aba5cc84dbaa",
+    "bytes": 178664
   }
 }

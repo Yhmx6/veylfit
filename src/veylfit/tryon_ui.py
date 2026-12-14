@@ -139,14 +139,16 @@ class ResultsPanel(ttk.Frame):
             self.enlarge.configure(state='normal' if job else 'disabled')
             self.save_image.configure(state='normal' if result else 'disabled')
             for key,var in self.review.items():var.set(REVIEW_LABELS[result['review'][key]] if result else '待检查')
-            for w in self.review_widgets:w.configure(state='readonly' if result else 'disabled')
+            for w in self.review_widgets:w.configure(state='readonly' if result and 'checks' not in result else 'disabled')
             self.note.set(result['note'] if result else '');self.note_entry.configure(state='normal' if result else 'disabled')
             if job:
                 from fit_advice import MODES
                 label=job['person_source'].get('baseline_label','已确认候选')
                 self.status.set(MODES.get(job.get('mode'),'历史任务（未区分模式）')+' · '+label+' · 衣物版本 '+str(job['garment_info']['revision'])+' · '+(STATUS_LABELS[result['status']] if result else '等待导回生成图'))
             else:self.status.set('每次导出会创建独立记录，保存项目后可跨次继续。')
-            keys=[job['asset_hashes']['person.png'] if job else None,job['asset_hashes']['garment.png'] if job else None,result['asset'] if result else None]
+            keys=[job['asset_hashes']['person.png'] if job else None,job['garment_info']['asset'] if job else None,result['asset'] if result else None]
+            if job and job.get('schema')=='veylfit.outfit-job.v2':
+                self.status.set('整套试穿 · 经典视图仅展示首件，请在搭配工作室中逐件核对。')
             self.photos=[]
             for view,key in zip(self.views,keys):
                 if key:
@@ -190,7 +192,7 @@ class ResultsPanel(ttk.Frame):
         if not self.job_id:return
         job=self.get_job();result=self.get_result() if self.result_id else None
         top=tk.Toplevel(self);top.title('当次底图 / 衣物 / 试穿结果');top.geometry('1080x670');top.photos=[]
-        for title,key in [('人物底图',job['asset_hashes']['person.png']),('衣物主图',job['asset_hashes']['garment.png']),('试穿结果',result['asset'] if result else None)]:
+        for title,key in [('人物底图',job['asset_hashes']['person.png']),('衣物主图',job['garment_info']['asset']),('试穿结果',result['asset'] if result else None)]:
             box=ttk.LabelFrame(top,text=title);box.pack(side='left',expand=True,fill='both')
             if key:
                 im=self.tab.project.image(key);im.thumbnail((350,600));ph=ImageTk.PhotoImage(im);top.photos.append(ph);ttk.Label(box,image=ph).pack(expand=True)

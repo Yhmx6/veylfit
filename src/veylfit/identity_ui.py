@@ -121,7 +121,7 @@ class IdentityTab(ttk.Frame):
         self.fit_note=tk.StringVar()
         ttk.Label(actions,textvariable=self.fit_note,wraplength=820).pack(anchor='w')
         ttk.Label(actions,textvariable=self.garment_note,wraplength=820).pack(anchor='w')
-        ttk.Label(actions,text='试衣包包含固定底图、真实面部、白模和衣物；导出后交给聊天生图。',wraplength=820).pack(anchor='w')
+        ttk.Label(actions,text='只导出选定人物图、衣物与细节、名称和试穿要求。请先核对内容，再自行决定是否交给生图工具。',wraplength=820).pack(anchor='w')
         self.tryon_button=ttk.Button(actions,text='导出试衣素材包…',command=lambda:self.guard(self.export_tryon))
         self.tryon_button.pack(anchor='e',pady=7)
         row=ttk.Frame(self.tryon_page);row.pack(fill='both',expand=True)
@@ -301,7 +301,7 @@ class IdentityTab(ttk.Frame):
         if path:
             job_id=self.project.tryon_package(path)
             self.results_page.job_id=job_id;self.results_page.result_id=None
-            self.app.status.set('试衣包已导出，任务 '+job_id[:8]+' 已记录。请保存项目；生成后到第 4 步导回结果。')
+            self.app.status.set('已导出任务 '+job_id[:8]+'。请保存人物档案，生成后到“试穿记录”导回结果。')
 
     def change_angle(self):
         angle=next(key for key,value in ANGLE_LABELS.items() if value==self.angle.get())

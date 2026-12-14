@@ -57,8 +57,6 @@ class FitAdvice:
         if person['source']=='fixed_baseline':
             keys.update({'person_'+angle+'.png':v['asset'] for angle,v in self.fixed_baseline()['views'].items()})
         files={name:self.assets[key] for name,key in keys.items()}
-        summary={k:deepcopy(profile[k]) for k in ('profile_id','revision','content_hash','basic','basic_source','measurements','shape_choices')}
-        files['人物资料.json']=json.dumps(summary,ensure_ascii=False,indent=2).encode('utf-8')
         schema={'schema':'veylfit.visual-fit-advice.v1','binding':binding(person,garment),'recommended':'relaxed / regular / slim','selected':'same as recommended','reason':'解释对这位用户、这件衣服的建议；不默认某种体型必须显瘦','construction':'说明肩袖、胸腹、下摆、内搭及开合；不修改人体','source':'chat_ai_visual_assessment','size_basis':'unknown','retail_size':None}
         schema.update(goal=goal,goal_detail=goal_detail,color_policy=color_policy,mode=mode)
         files['返回格式.json']=json.dumps(schema,ensure_ascii=False,indent=2).encode('utf-8')
@@ -67,7 +65,7 @@ class FitAdvice:
             '结合可见肩胸腹、服装结构、厚薄及叠穿空间；如用户没有明确审美目标，用舒适自然作为临时目标并说明。'
             '未观察到的特征不要编造。按返回格式输出JSON，保留mode、binding、goal、goal_detail、color_policy，selected设为recommended的值。'
             +self.effect_prompt(schema)).encode('utf-8')
-        atomic_write(path,archive_bytes({'schema':'veylfit.fit-analysis-request.v1','person_profile':summary,'mode':mode,'goal':goal,'goal_detail':goal_detail,'color_policy':color_policy,'binding':binding(person,garment),'garment_notes':garment['notes'],'asset_hashes':keys},files))
+        atomic_write(path,archive_bytes({'schema':'veylfit.fit-analysis-request.v1','mode':mode,'goal':goal,'goal_detail':goal_detail,'color_policy':color_policy,'binding':binding(person,garment),'garment_notes':garment['notes'],'files':sorted(files)},files))
         self.event('fit_analysis_package_exported',binding=binding(person,garment))
 
     def set_fit_advice(self,recommended,reason,construction,source='chat_ai_visual_assessment',selected=None,goal='natural',goal_detail='',color_policy='preserve'):

@@ -48,6 +48,8 @@ def run(output,intake=None):
         assert q.profile_snapshot()['status']=='draft' and q.state['tryon_jobs']==old
         root=tk.Tk();root.withdraw();app=DesktopApp(root);app.identity_tab.project=p;app.identity_tab.refresh();app.show_identity('b');root.update()
         assert app.module=='b';app.show_intake();root.update();app.pool.shutdown(wait=False);root.destroy()
+        from studio.check import run as studio_check
+        result["studio"]=studio_check(folder,p)
     result.update(profile_handoff='passed',manual_package_and_result_roundtrip='passed',approval_invalidation='passed',tk_modules='passed',
                   synthetic_measurement_rows=body.report['measurement_fit']['rows'],height_cm=body.report['measurement_fit']['height_cm'])
     if intake:
@@ -55,4 +57,3 @@ def run(output,intake=None):
         result['external_intake']={'photo_count':len(photos),'processed':True,'photo_fit_applied':report['photo_fit_applied'],'model_bytes':len(body.glb())}
     result['status']='passed'
     Path(output).write_text(json.dumps(result,ensure_ascii=False,indent=2),'utf-8')
-

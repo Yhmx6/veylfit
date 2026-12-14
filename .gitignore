@@ -54,3 +54,25 @@ release/
 !src/veylfit/shape_assets/heavy-atlas-v1.png
 !src/veylfit/shape_assets/normal-atlas-v1.png
 !src/veylfit/shape_assets/lean-atlas-v1.png
+*.veylfit-closet
+*.db
+*.sqlite*
+*.wal
+*.bak
+*.nupkg
+*.local.json
+ui/.test-output/
+ui/playwright-report/
+ui/test-results/
+ui/.cache/
+# Only the checked distribution model, self-authored sample art and redacted UI captures.
+!src/veylfit/studio_assets/u2netp.onnx
+!src/veylfit/studio_assets/pieces/*.webp
+!docs/media/*.webp
+!docs/media/*.png
+!docs/media/*.gif
+.impeccable/build/
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/questions/
+.impeccable/surfaces/

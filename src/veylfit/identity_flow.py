@@ -23,6 +23,8 @@ ANGLE_LABELS = {'front': '正面', 'oblique': '斜侧面（朝画面右）', 'si
 def valid_angle_pair(views):return set(views) in ({'front','oblique'},{'front','side'})
 MAX_FILE = 30 * 1024**2
 MAX_ARCHIVE = 240 * 1024**2
+MAX_RECORD = 12 * 1024**2  # Also accepts v0.2.1 manifests oversized by pretty-printing.
+MAX_ENTRIES = 900
 
 def now():
     return datetime.now(timezone.utc).isoformat()
@@ -34,6 +36,8 @@ def image_bytes(source):
     if isinstance(source, Image.Image):
         src = source
     else:
+        if not isinstance(source, bytes) and Path(source).stat().st_size > MAX_FILE:
+            raise ValueError('图片不得超过 30 MiB。')
         blob = source if isinstance(source, bytes) else Path(source).read_bytes()
         if len(blob) > MAX_FILE:
             raise ValueError('图片不得超过 30 MiB。')
@@ -42,7 +46,13 @@ def image_bytes(source):
             raise ValueError('请使用 JPG、PNG 或 WebP 图片。')
     if min(src.size) < 32 or src.width * src.height > 25_000_000:
         raise ValueError('图片尺寸应在 32 像素至 2500 万像素之间。')
-    rgb = ImageOps.exif_transpose(src).convert('RGB')
+    oriented = ImageOps.exif_transpose(src)
+    if 'A' in oriented.getbands() or 'transparency' in oriented.info:
+        layer = oriented.convert('RGBA')
+        rgb = Image.new('RGB', layer.size, 'white')
+        rgb.paste(layer, mask=layer.getchannel('A'))
+    else:
+        rgb = oriented.convert('RGB')
     clean = Image.frombytes('RGB', rgb.size, rgb.tobytes())
     buf = BytesIO(); clean.save(buf, format='PNG')
     if len(buf.getvalue()) > MAX_FILE:
@@ -60,10 +70,13 @@ def atomic_write(path, blob):
         if os.path.exists(temporary):
             os.unlink(temporary)
 
+def manifest_bytes(manifest):
+    return json.dumps(manifest, ensure_ascii=False, separators=(',', ':'), allow_nan=False).encode('utf-8')
+
 def archive_bytes(manifest, files):
     out = BytesIO()
     with ZipFile(out, 'w', ZIP_DEFLATED) as z:
-        z.writestr('manifest.json', json.dumps(manifest, ensure_ascii=False, indent=2))
+        z.writestr('manifest.json', manifest_bytes(manifest))
         for name, blob in files.items():
             z.writestr(name, blob)
     return out.getvalue()
@@ -92,6 +105,7 @@ class IdentityProject(PersonProfile,FitAdvice,CalibrationFlow,GarmentWorkflow):
         return digest(json.dumps(self.state['refs'], sort_keys=True, ensure_ascii=False).encode())
 
     def clear_candidates(self, reason):
+        self.state.pop('fit_advice', None)
         if self.state.get('calibration'):
             self.state['history'].append(dict(reason=reason,calibration=deepcopy(self.state['calibration'])))
         self.state['calibration']=None
@@ -131,14 +145,14 @@ class IdentityProject(PersonProfile,FitAdvice,CalibrationFlow,GarmentWorkflow):
 
     def approve_refs(self, value):
         if value and set(self.state['refs']) != set(ROLES):
-            raise ValueError('请准备正面、斜侧面和白模三种参考。')
+            raise ValueError('请准备正脸、侧脸和后台体型参考。')
         if not value and self.state['refs_approved']:
             self.clear_candidates('取消素材确认')
         self.state['refs_approved'] = bool(value)
 
     def require_refs(self):
         if set(self.state['refs']) != set(ROLES) or not self.state['refs_approved']:
-            raise ValueError('请先准备并确认两张面部参考和白模。')
+            raise ValueError('请先准备并确认两张面部参考和后台体型。')
 
     def start_batch(self):
         self.require_refs()
@@ -296,18 +310,13 @@ class IdentityProject(PersonProfile,FitAdvice,CalibrationFlow,GarmentWorkflow):
         garment=deepcopy(self.garment_info())
         keys.update({'garment_detail_'+str(i)+'.png':key for i,key in enumerate(garment['details'],1)})
         keys.update({r+'.png':self.state['refs'][r]['asset'] for r in ROLES})
-        def profile_assets(value):
-            if isinstance(value,dict):
-                for v in value.values():profile_assets(v)
-            elif isinstance(value,list):
-                for v in value:profile_assets(v)
-            elif isinstance(value,str) and value in self.assets:
-                keys['profile_assets/'+value+'.png']=value
-        profile_assets(profile)
-        files={name:self.assets[key] for name,key in keys.items()}
+        # The complete binding stays inside the local archive. The manual handoff
+        # gets just the chosen view and this garment, never other body photos.
+        files={name:self.assets[key] for name,key in keys.items()
+               if name=='person.png' or name.startswith('garment')}
         prompt=(('以 person.png 为已确认人物底图，还原 garment.png 中明确展示的衣物；' if self.tryon_mode()=='faithful' else '以 person.png 为已确认人物底图，garment.png 作为搭配参考，按下述明确要求生成服装方案；')+
             '保留底图的脸型、眼镜、发型、表情、身体体积、姿势、镜头与背景。'
-            'face_front.png 和 face_side.png 是本人真实参考，body.png 仅辅助体型。'
+            '仅使用本次提供的人物图作为身份和体型依据。'
             '未明确要求改色时保持参考衣物颜色；按本次明确要求处理配色。保持图案和款式结构，允许自然褶皱，不瘦身，不改脸。输出一张完整全身试衣照。'
             '不要用其他试衣结果串联生成。')
         if person['source']=='fixed_baseline':
@@ -320,11 +329,7 @@ class IdentityProject(PersonProfile,FitAdvice,CalibrationFlow,GarmentWorkflow):
             '附加 garment_detail 图片仅补充同一件衣物的背面或局部细节，不视为额外衣物。'
             '用户衣物说明：'+garment['notes']+'。没有尺寸资料时不承诺真实合身或尺码准确。')
         prompt+=self.fit_prompt(advice)
-        files['人物档案.json']=json.dumps(profile,ensure_ascii=False,indent=2).encode('utf-8')
-        model=(profile.get('intake') or {}).get('body_model')
-        if model:files['body_model.glb']=self.resources[model['sha256']]
         files['试衣要求.txt']=prompt.encode('utf-8')
-        if advice:files['视觉松量建议.json']=json.dumps(advice,ensure_ascii=False,indent=2).encode('utf-8')
         files['操作说明.txt']='解压后将图片及试衣要求交给聊天生图。本程序未自动上传或生成，生成图仅用于外观参考。'.encode('utf-8')
         job_id=uuid4().hex
         manifest=dict(schema='fitlogic.tryon-request.v1',project_id=self.state['project_id'],job_id=job_id,
@@ -335,7 +340,9 @@ class IdentityProject(PersonProfile,FitAdvice,CalibrationFlow,GarmentWorkflow):
             fixed_baseline=deepcopy(self.state['baseline']) if person['source']=='fixed_baseline' else None,
             request=deepcopy(self.state['request']),
             reference_fingerprint=self.fingerprint(),asset_hashes=keys,created_at=now())
-        atomic_write(path,archive_bytes(manifest,files))
+        public=dict(schema='veylfit.handoff.v2',job_id=job_id,mode=self.tryon_mode(),
+                    files=sorted(files))
+        atomic_write(path,archive_bytes(public,files))
         self.state['tryon_jobs'].append(dict(id=job_id,**deepcopy(manifest),prompt=prompt,results=[]))
         self.event('tryon_package_exported',job_id=job_id,person_source=person,garment=self.state['garment'])
         return job_id
@@ -347,12 +354,16 @@ class IdentityProject(PersonProfile,FitAdvice,CalibrationFlow,GarmentWorkflow):
         self.validate_profiles()
         self.validate_calibration()
         self.validate_workflow()
-        if len(self.assets)+len(self.resources)+1>300 or sum(len(v) for v in [*self.assets.values(),*self.resources.values()])+len(json.dumps(self.state).encode())>MAX_ARCHIVE:
+        record = manifest_bytes(self.state)
+        if len(self.assets)+len(self.resources)+1>MAX_ENTRIES or sum(len(v) for v in [*self.assets.values(),*self.resources.values()])+len(record)>MAX_ARCHIVE:
             raise ValueError('项目已接近容量上限，请新建试衣项目，避免生成无法重新打开的文件。')
-        if len(json.dumps(self.state,ensure_ascii=False).encode())>2*1024**2:raise ValueError('项目记录过大，请新建项目。')
+        if len(record)>MAX_RECORD:raise ValueError('项目记录过大，请新建项目。')
         files={'assets/'+k+'.png':v for k,v in self.assets.items()}
         files.update({'resources/'+k+'.glb':v for k,v in self.resources.items()})
-        atomic_write(path,archive_bytes(self.state,files))
+        output=archive_bytes(self.state,files)
+        if len(output)>MAX_ARCHIVE:
+            raise ValueError('人物档案超过 240 MiB。请移除不需要的结果或另建档案。')
+        atomic_write(path,output)
 
     @classmethod
     def load(cls,path):
@@ -362,14 +373,18 @@ class IdentityProject(PersonProfile,FitAdvice,CalibrationFlow,GarmentWorkflow):
         p=cls()
         with ZipFile(path) as z:
             infos=z.infolist()
-            if len(infos)>300 or sum(i.file_size for i in infos)>MAX_ARCHIVE or len({i.filename for i in infos})!=len(infos):
+            if len(infos)>MAX_ENTRIES or sum(i.file_size for i in infos)>MAX_ARCHIVE or len({i.filename for i in infos})!=len(infos):
                 raise ValueError('项目包大小或文件列表无效。')
-            if z.getinfo('manifest.json').file_size>2*1024**2:
+            if 'manifest.json' not in z.namelist():
+                raise ValueError('没有找到人物档案记录。请打开保存的人物档案，不要选择试穿交接包。')
+            if z.getinfo('manifest.json').file_size>MAX_RECORD:
                 raise ValueError('项目记录过大。')
             state=json.loads(z.read('manifest.json'))
-            if state.get('schema')!=SCHEMA or len(state.get('candidates',[]))!=3:
+            if not isinstance(state,dict) or state.get('schema')!=SCHEMA or not isinstance(state.get('candidates'),list) or len(state['candidates'])!=3:
                 raise ValueError('这不是支持的映衣间人物项目。')
             for info in infos:
+                if info.filename!='manifest.json' and not info.filename.startswith(('resources/','assets/')):
+                    raise ValueError('档案包含无法识别的内容，请使用原始人物档案。')
                 if info.filename.startswith('resources/'):
                     key=info.filename[10:-4]
                     if len(key)!=64 or info.filename!='resources/'+key+'.glb' or info.file_size>MAX_FILE:

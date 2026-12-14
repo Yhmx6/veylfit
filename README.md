@@ -1,69 +1,53 @@
+[![映衣间 Veylfit · 换一件，看看一整套](docs/media/cover.webp)](https://yhmx6.github.io/veylfit/)
+
 # 映衣间 · Veylfit
 
 > 买之前，先看看这件衣服穿在“你”身上、放进你的生活里是什么样。
 
-## 它能做什么
+[**在线试搭**](https://yhmx6.github.io/veylfit/)　·　[**下载 Windows 版**](https://github.com/Yhmx6/veylfit/releases/download/v0.3.0/Veylfit-Setup-0.3.0-windows-x64.exe)　·　[离线试搭手册](https://github.com/Yhmx6/veylfit/releases/download/v0.3.0/Veylfit-Guide-0.3.0.html)　·　[使用说明](docs/Windows使用说明.md)　·　[版本与校验](https://github.com/Yhmx6/veylfit/releases/tag/v0.3.0)
 
-- **体型建档**：记录你的体型信息，作为试穿的基础。
-- **人物一致性**：以你确认的脸部和体型为基准，让多次试穿尽量保持同一个人的样貌和身形；生成后仍需检查确认。
-- **衣物试穿**：把选中的衣物穿到你的形象上，预览搭配效果。
-- **生活场景**：不只是白底棚拍，把穿搭放进日常场景里看整体效果。当前通过手动生图工作流完成，桌面端暂未内置自由场景选择器。
+映衣间是一个 Windows 个人衣橱和虚拟试衣工具。把自己的衣服和想买的单品放在一起，固定常穿的裤子和鞋，换几件外套看看。喜欢的组合可以整套存下来，下次接着搭。
 
-## 当前版本
+**不必先准备照片。** 在线试搭和离线手册内置 29 件原创单品、6 套示例。挑一件，点“对照”，再把喜欢的版本下载成穿搭卡。个人衣橱、照片与试穿记录由桌面版保管。
 
-Windows桌面试衣测试版 **0.2.1**：人物建档与试衣搭配两个模块。生图采用手动素材包交接，程序不会自动上传照片或调用生图服务。
+![Windows 工作室实际界面，左侧选外套，中间看整套平铺图，右侧调整穿法和保存](docs/media/board.webp)
 
-## 安装
+## 只换一件，其他都留着
 
-从 [Releases](https://github.com/Yhmx6/veylfit/releases) 下载 Windows x64 安装程序并核对SHA256。无需预装Python或MakeHuman。当前为小范围测试版、未签名；支持Windows 10/11 x64，更多设备兼容性仍需试用。
+卡其短风衣和酒红夹克，哪件更配这条深蓝牛仔裤？左右两套里，同号标记会指向发生变化的衣服。可以换回原款、另存两套，也能把两版放进同一张对照图。
 
-操作步骤见 [Windows使用说明](docs/Windows使用说明.md)。
+![两套并排，01 号标记分别指向卡其风衣和酒红夹克，其余四件相同](docs/media/compare.webp)
 
-## 流程
+| 把衣服放进来 | 把搭配留下来 |
+| --- | --- |
+| [![示例衣橱和筛选](docs/media/closet.webp)](docs/media/closet.webp) | [![六套示例搭配](docs/media/collection.webp)](docs/media/collection.webp) |
+| 拖入或粘贴照片，本机抠图，也能从一张购物图拆出几件衣服。按颜色、季节、标签、已拥有或想买查找。 | 一套最多 8 件，记住穿着层次、位置和穿法。看一件衣服搭过什么，或从日历找回某天穿过的那套。 |
 
-1. 填写基本资料，依次选择整体体型和四个部位；可选填胸、自然腰、腹、臀围、肩宽和腿内长。
-2. 导入正侧全身照，检查照片标记，生成后台体型；查看填写值与模型值的差异。
-3. 准备面部原照，手动生成并依次确认体型、正脸和侧脸，固定人物版本。
-4. 选择真实衣物试穿或搭配推荐，导入衣物、选择效果、导出素材包。
-5. 手动生成后导回，分别检查脸、身体和衣物，并保存历史。
+## 先看搭配，再决定要不要试穿
 
-人物原始数据与试衣任务快照分离；换衣不改变真实体型，修改人物资料会要求重新确认。
+- **一衣多搭**　固定想穿的那件，选场合和季节，用衣橱里的单品试几种组合。[查看组合示例](docs/media/options.webp)
+- **在本人照上比色**　同一张照片上可以换单件、换整套、并排看。调整一次摆放位置，下次还能沿用。平面比色只看颜色和构图。
+- **准备整套试穿**　用一张本人着装全身照，或打开已确认角度的档案。选穿法、地点、动作、表情和道具，逐图核对本次交接内容。[查看场景设置](docs/media/scenes.webp)
+- **核对和复用**　收到结果后导回原任务，比较版本并逐件标记问题。下次可以带着当时的衣物与穿法再试一次。已有相同要求的任务会先提示回看。
 
-六项尺寸已经参与几何拟合，但对应模板近似位置，数值符合不代表真人扫描精度或服装尺码保证。当前模型路径仅验证成年男性；女性资料可保存草稿。多件套装、自由场景界面和自动生图尚未接入。
+**选衣、平铺、对照和照片比色都在本机完成，不消耗生图额度。** 想看生成的上身照片时，需要自行把选定图片和要求交给外部工具，再把结果导回。映衣间不自动上传或代付。外部服务可能收费。
 
-## 开发与构建
+## Windows 0.3.0 · 搭配工作室测试版
 
-Windows x64、Python 3.12，建议独立虚拟环境：
+适用于 Windows 10 / 11 x64。安装包内含 Python 和本机处理资源，工作室使用 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。保留经典建档与单件试穿入口。安装程序**尚未签名**，请从[发布页](https://github.com/Yhmx6/veylfit/releases/tag/v0.3.0)获取并核对 [SHA-256](https://github.com/Yhmx6/veylfit/releases/download/v0.3.0/SHA256SUMS.txt)。
 
-```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-python -m pip install -r requirements-lock.txt
-python src/veylfit/main.py
-python -m unittest discover -s tests -v
-python src/veylfit/main.py --self-test build/self-test.json
-```
+| 想保留的内容 | 保存方法 |
+| --- | --- |
+| 单品、搭配、当前草稿、穿着日历 | 当前用户的本机衣橱。换电脑前，从设置备份为 `.veylfit-closet` |
+| 人物、照片、确认版本、试穿与复核记录 | 单独保存为 `.veylfit-person`。可打开旧版人物档案、`.veylfit` 和 `.fitlogic` |
+| 只想展示给朋友的一套衣服 | 导出平铺穿搭卡或对照 PNG，分享前检查图里的名称与原图内容 |
 
-安装 Inno Setup 6 后：
+衣橱备份、人物文件和交接包内容不同，均需妥善保管。完整建档的几何路径目前仅验证成年男性。实物试穿默认要求保留衣服原色、版型与用户真实体型，结果仍需本人核对。照片、模型与比色图都不能保证实际尺码、松紧或合身效果。[了解数据去向](docs/隐私与资产边界.md)
 
-```powershell
-powershell -File packaging/build.ps1 -InnoCompiler "C:\Program Files (x86)\Inno Setup 6\ISCC.exe"
-```
+## 项目资料
 
-程序产物在dist，安装包在release。通用资源有显式哈希清单。
+[使用说明](docs/Windows使用说明.md) · [同类产品研究与路线](docs/同类产品研究与路线.md) · [产品需求](docs/PRD-产品需求文档.md) · [技术方案](docs/产品与技术方案.md) · [界面设计](DESIGN.md) · [开发与构建](docs/开发与构建.md) · [发布验收](docs/发布验收-0.3.0.md) · [更新记录](CHANGELOG.md)
 
-## 许可证
+欢迎用[示例衣物反馈问题](https://github.com/Yhmx6/veylfit/issues)。请勿上传真实人像、身体数据、档案、备份或试穿包。
 
-自 **v0.2.1** 起，项目有权许可的原创代码、构建脚本、测试和文档采用 **[PolyForm Noncommercial 1.0.0](LICENSE)**：允许该许可范围内的非商业使用、修改和分享；超出允许用途的商业使用需另行书面授权。分发时保留许可证或其网址及Required Notice。
-
-这是非商业源码可用许可，非OSI开源许可证；标准条款中对教育、公益等机构的明示许可保留。第三方模型、网格及组件仍按各自许可提供，不被本项目追加非商业限制；用户照片、个人档案和生成结果不纳入软件许可。
-
-[中文说明](LICENSE.zh-CN.md) · [适用范围及历史版本](LICENSE-SCOPE.md) · [商业授权](COMMERCIAL.md) · [第三方许可](THIRD_PARTY_NOTICES.md)
-
-新安装包包含上述文件，并在安装时展示许可。旧v0.2.0发布文件保持原样。
-
-## 文档与隐私
-
-[产品与技术方案](docs/产品与技术方案.md) · [PRD](docs/PRD-产品需求文档.md) · [0.2.1发布验收](docs/发布验收-0.2.1.md) · [0.2.0功能验收](docs/发布验收-0.2.0.md)
-
-仓库及安装包不含真人照片、个人体型档案或固定人物模板。用户保存的档案可能含私密照片；上传交接包给生图服务由用户自行决定。系统同步目录可能自动同步文件。卸载不删除用户档案。
+项目原创代码、构建脚本、测试和文档按 [PolyForm Noncommercial 1.0.0](LICENSE) 提供。第三方组件、模型与字体保留各自许可。[中文说明](LICENSE.zh-CN.md) · [适用范围](LICENSE-SCOPE.md) · [第三方声明](THIRD_PARTY_NOTICES.md) · [商业联系](COMMERCIAL.md)

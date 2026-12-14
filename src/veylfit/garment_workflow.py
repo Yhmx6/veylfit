@@ -33,6 +33,7 @@ class GarmentWorkflow:
         name=text_field(name,100,'衣物名称') or '未命名衣物'
         if category not in CATEGORIES:raise ValueError('衣物品类无效。')
         key=self.add_asset(source)
+        self.state.pop('fit_advice',None)
         self.state['garment']=key
         self.state['garment_info']=dict(id=uuid4().hex,revision=1,name=name,category=category,
             original_asset=key,asset=key,crop=None,details=[],notes='')
@@ -44,6 +45,7 @@ class GarmentWorkflow:
         notes=text_field(notes,2000,'衣物说明')
         if category not in CATEGORIES:raise ValueError('衣物品类无效。')
         if (name,category,notes)==(info['name'],info['category'],info['notes']):return
+        self.state.pop('fit_advice',None)
         info.update(name=name,category=category,notes=notes,revision=info['revision']+1)
         self.event('garment_metadata_changed',garment_id=info['id'],revision=info['revision'])
 
@@ -57,6 +59,8 @@ class GarmentWorkflow:
             if not (0<=x0<x1<=original.width and 0<=y0<y1<=original.height and x1-x0>=32 and y1-y0>=32):
                 raise ValueError('请在原图内选取至少 32×32 像素的衣物范围。')
             key=self.add_asset(original.crop(tuple(crop)))
+        if (key,crop)==(info['asset'],info['crop']):return
+        self.state.pop('fit_advice',None)
         info.update(asset=key,crop=crop,revision=info['revision']+1)
         self.state['garment']=key
         self.event('garment_crop_changed',garment_id=info['id'],revision=info['revision'])
@@ -67,12 +71,14 @@ class GarmentWorkflow:
         key=self.add_asset(source)
         if key in info['details'] or key in (info['original_asset'],info['asset']):
             raise ValueError('这张图片已作为主图或细节参考。')
+        self.state.pop('fit_advice',None)
         info['details'].append(key);info['revision']+=1
         self.event('garment_detail_added',garment_id=info['id'],asset=key)
 
     def remove_garment_detail(self,index):
         info=self.garment_info()
         if index not in range(len(info['details'])):raise ValueError('细节图不存在。')
+        self.state.pop('fit_advice',None)
         info['details'].pop(index);info['revision']+=1
         self.event('garment_detail_removed',garment_id=info['id'],index=index)
 
@@ -84,11 +90,22 @@ class GarmentWorkflow:
     def import_tryon_result(self,job_id,source,belongs_to_job):
         job=self.tryon_job(job_id)
         if belongs_to_job is not True:raise ValueError('请先确认结果对应所选任务的衣物、人物和角度。')
-        key=self.add_asset(source)
-        if key in job['asset_hashes'].values():raise ValueError('导入的是本次输入参考，请选择生成的试穿结果。')
+        from identity_flow import image_bytes, digest
+        blob = image_bytes(source)
+        key = digest(blob)
+        if key in job['asset_hashes'].values() or key in job.get('input_pixels',()):
+            raise ValueError('这是本次提交的参考图。请选择生成后的试穿结果。')
         if any(r['asset']==key for r in job['results']):raise ValueError('此结果已保存在本任务中。')
+        if any(key in other['asset_hashes'].values() or key in other.get('input_pixels',()) or any(r['asset']==key for r in other['results']) for other in self.state['tryon_jobs']):
+            raise ValueError('这张图片已属于其他试穿任务，请核对后选择新的结果。')
+        if key==self.state.get('garment') or key in (v['asset'] for v in self.state['refs'].values()):
+            raise ValueError('这是档案里的参考图，请选择生成的试穿结果。')
+        self.assets[key]=blob
         result=dict(id=uuid4().hex,asset=key,imported_at=stamp(),source_confirmed=True,
             review=dict(face='pending',body='pending',garment='pending'),status='pending',note='',reviewed_at=None)
+        if job.get('schema')=='veylfit.outfit-job.v2':
+            from studio.jobs import checks_for
+            result['checks']=dict.fromkeys(checks_for(job),'pending')
         job['results'].append(result)
         self.event('tryon_result_imported',job_id=job_id,result_id=result['id'])
         return result['id']
@@ -101,8 +118,15 @@ class GarmentWorkflow:
     def review_tryon_result(self,job_id,result_id,review,note=''):
         result=self.tryon_result(job_id,result_id)
         status=result_status(review);note=text_field(note,2000,'问题备注')
+        if 'checks' in result:
+            from studio.jobs import rollup
+            if rollup(self.tryon_job(job_id),result['checks'])!=review:
+                raise ValueError('请在新版搭配台中逐件检查衣物、人物与场景。')
+        if result['review']==review and result['note']==note:return
+        changed=result['review']!=review
         result.update(review=deepcopy(review),status=status,note=note,reviewed_at=stamp())
-        self.event('tryon_result_reviewed',job_id=job_id,result_id=result_id,status=status,review=deepcopy(review),note=note)
+        if changed:
+            self.event('tryon_result_reviewed',job_id=job_id,result_id=result_id,status=status,review=deepcopy(review))
 
     def init_workflow_state(self):
         self.state.setdefault('tryon_mode','faithful')
@@ -128,7 +152,9 @@ class GarmentWorkflow:
 
     def validate_workflow(self):
         from fit_advice import validate as validate_fit,MODES
+        from studio.jobs import check_photo, validate_job, SCHEMA as OUTFIT_SCHEMA
         self.tryon_mode()
+        check_photo(self)
         info=self.state['garment_info']
         if bool(info)!=bool(self.state['garment']):raise ValueError('衣物资料缺失。')
         if info:
@@ -137,7 +163,16 @@ class GarmentWorkflow:
         ids=set();result_ids=set()
         for j in self.state['tryon_jobs']:
             if not j['id'] or j['id'] in ids:raise ValueError('试衣任务编号重复。')
-            ids.add(j['id']);self.validate_garment_info(j['garment_info'])
+            ids.add(j['id'])
+            if j.get('schema')==OUTFIT_SCHEMA:
+                validate_job(self,j,self.assets)
+                for r in j['results']:
+                    if not r['id'] or r['id'] in result_ids or r['source_confirmed'] is not True:
+                        raise ValueError('试穿结果编号或来源有误。')
+                    result_ids.add(r['id'])
+                    text_field(r['note'],2000,'问题备注')
+                continue
+            self.validate_garment_info(j['garment_info'])
             keys=j['asset_hashes']
             if not {'person.png','garment.png','face_front.png','face_side.png','body.png'}<=set(keys):raise ValueError('试衣快照不完整。')
             for key in keys.values():self.assets[key]

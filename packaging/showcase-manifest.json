@@ -1,0 +1,66 @@
+{
+  "docs/media/cover.webp": {
+    "bytes": 76912,
+    "sha256": "5ce7f972623b92e3beb9c91901f563567a65829005544e0b7d146ef815ee5837"
+  },
+  "docs/media/cover.webp.json": {
+    "bytes": 146,
+    "sha256": "28bdbb157039ad4f0416fbf15868b08e618e7c41a9f0770c252647247c245c10"
+  },
+  "docs/media/board.webp": {
+    "bytes": 587774,
+    "sha256": "855e9766dbe4a53fa16be3ebf689a86049a738cefcdfcb56a8da0247e7b643bb"
+  },
+  "docs/media/board.webp.json": {
+    "bytes": 134,
+    "sha256": "9ae659dae50fa0a4e157c6c400716787ef6d283b0577de57b19de8facd131605"
+  },
+  "docs/media/compare.webp": {
+    "bytes": 260996,
+    "sha256": "00ea01445f58cf397e4d7a125b2e5e794f981be635afe0a7c4bade7ffaa08c08"
+  },
+  "docs/media/compare.webp.json": {
+    "bytes": 141,
+    "sha256": "f305d0796113ef5d10e7f1cf12a80a942bbb5d15d5bcdf22c6f832b64b5a339d"
+  },
+  "docs/media/closet.webp": {
+    "bytes": 239454,
+    "sha256": "866eb2c860ea2395bed93b22355ec4fe3c26cd860db97fe838f6246e11ac4e55"
+  },
+  "docs/media/closet.webp.json": {
+    "bytes": 141,
+    "sha256": "03dc9753c9cbaf7e90a5313ed1009cabbe37cce0cc4cf1152d05fc0105883c08"
+  },
+  "docs/media/collection.webp": {
+    "bytes": 314584,
+    "sha256": "fcd78ca0681d380d2d1a8c5febc511c2eefdab3b2150200f930d4526184b386c"
+  },
+  "docs/media/collection.webp.json": {
+    "bytes": 138,
+    "sha256": "789b92e877936e79fe1b2dcd6bac69a6c4c8fc56f1997044445fe5b07cdf2dae"
+  },
+  "docs/media/options.webp": {
+    "bytes": 201250,
+    "sha256": "2e725f942acfc6958f66a6214ba48fcbc636209111d8e87013c2a368b566c39f"
+  },
+  "docs/media/options.webp.json": {
+    "bytes": 141,
+    "sha256": "341564141f212bdbf0ba160023b633baca1d128b4c98b6acbd22504d90159156"
+  },
+  "docs/media/assembly.webp": {
+    "bytes": 137108,
+    "sha256": "aec6ff5f0548370d5e1cc6029c1134cf3e457ec1e6534fed460edbf78cc6acd4"
+  },
+  "docs/media/assembly.webp.json": {
+    "bytes": 147,
+    "sha256": "268301b3784ec9cecf48e779f4984308a82564513f5bc71e4c488c115ba79034"
+  },
+  "docs/media/scenes.webp": {
+    "bytes": 54000,
+    "sha256": "82001ef5e09a6025cb4b13a34e98bd5c6f504435a6a2eeb017a8d146fb930cf0"
+  },
+  "docs/media/scenes.webp.json": {
+    "bytes": 150,
+    "sha256": "bc25118cd720dfd678fec33cd5553df7faadaa62aefe3d2ae882493c54742092"
+  }
+}

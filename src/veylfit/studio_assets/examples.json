@@ -1,0 +1,459 @@
+[
+  {
+    "id": "example-counter-jacket",
+    "name": "酒红飞行夹克",
+    "category": "outer",
+    "color": "#772738",
+    "seasons": [
+      "秋",
+      "冬"
+    ],
+    "tags": [
+      "休闲",
+      "复古"
+    ],
+    "note": "保留罗纹领、金属拉链和斜插袋。"
+  },
+  {
+    "id": "example-counter-trench",
+    "name": "卡其短风衣",
+    "category": "outer",
+    "color": "#bb9469",
+    "seasons": [
+      "春",
+      "秋"
+    ],
+    "tags": [
+      "通勤",
+      "轻便"
+    ],
+    "note": "保留翻领与腰带。"
+  },
+  {
+    "id": "example-counter-blazer",
+    "name": "藏蓝西装外套",
+    "category": "outer",
+    "color": "#353b49",
+    "seasons": [
+      "春",
+      "秋",
+      "冬"
+    ],
+    "tags": [
+      "通勤",
+      "正式"
+    ],
+    "note": "保留驳领与单排扣。"
+  },
+  {
+    "id": "example-counter-denim",
+    "name": "水洗牛仔夹克",
+    "category": "outer",
+    "color": "#819eb5",
+    "seasons": [
+      "春",
+      "秋"
+    ],
+    "tags": [
+      "休闲",
+      "牛仔"
+    ],
+    "note": "门襟和胸袋处保留浅色明线。"
+  },
+  {
+    "id": "example-counter-field",
+    "name": "橄榄绿工装外套",
+    "category": "outer",
+    "color": "#65694a",
+    "seasons": [
+      "春",
+      "秋"
+    ],
+    "tags": [
+      "户外",
+      "工装"
+    ],
+    "note": "保留翻盖口袋和门襟。"
+  },
+  {
+    "id": "example-counter-cardigan",
+    "name": "奶油色针织开衫",
+    "category": "outer",
+    "color": "#dbc7ad",
+    "seasons": [
+      "春",
+      "秋"
+    ],
+    "tags": [
+      "针织",
+      "休闲"
+    ],
+    "note": "留意罗纹收口和开襟。"
+  },
+  {
+    "id": "example-counter-tee",
+    "name": "燕麦色针织衫",
+    "category": "top",
+    "color": "#e3d1b2",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "tags": [
+      "针织",
+      "基础款"
+    ],
+    "note": "保留圆领和纵向针织纹。"
+  },
+  {
+    "id": "example-counter-pants",
+    "name": "深蓝直筒牛仔裤",
+    "category": "bottom",
+    "color": "#36465b",
+    "seasons": [
+      "春",
+      "夏",
+      "秋",
+      "冬"
+    ],
+    "tags": [
+      "牛仔",
+      "休闲"
+    ],
+    "note": "保持直筒裤腿和明线。"
+  },
+  {
+    "id": "example-counter-loafers",
+    "name": "深棕乐福鞋",
+    "category": "shoes",
+    "color": "#533626",
+    "seasons": [
+      "春",
+      "秋",
+      "冬"
+    ],
+    "tags": [
+      "皮革",
+      "通勤"
+    ],
+    "note": "保留鞋头压线。"
+  },
+  {
+    "id": "example-counter-bag",
+    "name": "焦糖色腋下包",
+    "category": "bag",
+    "color": "#aa6032",
+    "seasons": [
+      "春",
+      "夏",
+      "秋",
+      "冬"
+    ],
+    "tags": [
+      "通勤",
+      "皮革"
+    ],
+    "note": "保留琥珀棕皮革和方扣。"
+  },
+  {
+    "id": "example-daily-cardi",
+    "name": "驼色针织开衫",
+    "category": "outer",
+    "color": "#c28e61",
+    "seasons": [
+      "春",
+      "秋"
+    ],
+    "tags": [
+      "针织",
+      "休闲"
+    ],
+    "note": "保留门襟、木扣与两侧口袋。"
+  },
+  {
+    "id": "example-daily-tank",
+    "name": "奶油白罗纹背心",
+    "category": "top",
+    "color": "#f0e5d0",
+    "seasons": [
+      "春",
+      "夏"
+    ],
+    "tags": [
+      "轻薄",
+      "基础款"
+    ],
+    "note": "保留肩带和细罗纹。"
+  },
+  {
+    "id": "example-daily-jeans",
+    "name": "水洗直筒牛仔裤",
+    "category": "bottom",
+    "color": "#597e99",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "tags": [
+      "牛仔",
+      "休闲"
+    ],
+    "note": "保留水洗明暗与口袋轮廓。"
+  },
+  {
+    "id": "example-daily-tee",
+    "name": "炭灰短袖 T 恤",
+    "category": "top",
+    "color": "#373c39",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "tags": [
+      "基础款",
+      "休闲"
+    ],
+    "note": "圆领，袖边双线。"
+  },
+  {
+    "id": "example-daily-shirt",
+    "name": "米白亚麻衬衫",
+    "category": "top",
+    "color": "#f1e8d8",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "tags": [
+      "通勤",
+      "亚麻"
+    ],
+    "note": "保留胸袋和小翻领。"
+  },
+  {
+    "id": "example-daily-skirt",
+    "name": "鼠尾草绿半裙",
+    "category": "bottom",
+    "color": "#929b7a",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "tags": [
+      "休闲",
+      "轻薄"
+    ],
+    "note": "保留细褶和自然垂坠。"
+  },
+  {
+    "id": "example-daily-pants",
+    "name": "燕麦色阔腿裤",
+    "category": "bottom",
+    "color": "#c7b99c",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "tags": [
+      "通勤",
+      "轻便"
+    ],
+    "note": "保留裤腰打褶和宽裤脚。"
+  },
+  {
+    "id": "example-daily-dress",
+    "name": "豆沙粉连衣裙",
+    "category": "dress",
+    "color": "#b37a6e",
+    "seasons": [
+      "春",
+      "夏"
+    ],
+    "tags": [
+      "约会",
+      "轻薄"
+    ],
+    "note": "保留交叠领与腰头。"
+  },
+  {
+    "id": "example-daily-striped",
+    "name": "海军蓝条纹衫",
+    "category": "top",
+    "color": "#394958",
+    "seasons": [
+      "春",
+      "秋"
+    ],
+    "tags": [
+      "条纹",
+      "休闲"
+    ],
+    "note": "保留横向蓝白条纹的方向和间距。"
+  },
+  {
+    "id": "example-daily-bag",
+    "name": "栗棕手提包",
+    "category": "bag",
+    "color": "#79442c",
+    "seasons": [
+      "春",
+      "夏",
+      "秋",
+      "冬"
+    ],
+    "tags": [
+      "复古",
+      "皮革"
+    ],
+    "note": "保留提手和金色锁扣。"
+  },
+  {
+    "id": "example-daily-shoes",
+    "name": "咖色乐福鞋",
+    "category": "shoes",
+    "color": "#79472f",
+    "seasons": [
+      "春",
+      "秋"
+    ],
+    "tags": [
+      "通勤",
+      "复古"
+    ],
+    "note": "保留皮革明线和低跟。"
+  },
+  {
+    "id": "example-daily-sneaker",
+    "name": "米白休闲鞋",
+    "category": "shoes",
+    "color": "#e3ddce",
+    "seasons": [
+      "春",
+      "夏",
+      "秋",
+      "冬"
+    ],
+    "tags": [
+      "休闲",
+      "轻便"
+    ],
+    "note": "保留低帮与大底。"
+  },
+  {
+    "id": "example-lookbook-field",
+    "name": "苔绿工装夹克",
+    "category": "outer",
+    "color": "#577356",
+    "seasons": [
+      "春",
+      "秋"
+    ],
+    "tags": [
+      "工装",
+      "户外"
+    ],
+    "note": "前襟敞开，保留翻盖胸袋。"
+  },
+  {
+    "id": "example-lookbook-blazer",
+    "name": "沙色亚麻西装",
+    "category": "outer",
+    "color": "#c8b69b",
+    "seasons": [
+      "春",
+      "秋"
+    ],
+    "tags": [
+      "通勤",
+      "亚麻"
+    ],
+    "note": "保持驳领、双袋和单排扣。"
+  },
+  {
+    "id": "example-lookbook-knit",
+    "name": "栗色针织外套",
+    "category": "outer",
+    "color": "#914f40",
+    "seasons": [
+      "春",
+      "秋",
+      "冬"
+    ],
+    "tags": [
+      "休闲",
+      "针织"
+    ],
+    "note": "保留针织纹理。"
+  },
+  {
+    "id": "example-lookbook-shirt",
+    "name": "象牙白棉衬衫",
+    "category": "top",
+    "color": "#eeeee0",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "tags": [
+      "通勤",
+      "基础款"
+    ],
+    "note": "保留领口和门襟。"
+  },
+  {
+    "id": "example-lookbook-jeans",
+    "name": "靛蓝五袋裤",
+    "category": "bottom",
+    "color": "#283d54",
+    "seasons": [
+      "春",
+      "秋",
+      "冬"
+    ],
+    "tags": [
+      "牛仔",
+      "休闲"
+    ],
+    "note": "保留明线和裤脚。"
+  },
+  {
+    "id": "example-lookbook-cap",
+    "name": "卡其棒球帽",
+    "category": "extra",
+    "color": "#aa875b",
+    "seasons": [
+      "春",
+      "夏",
+      "秋"
+    ],
+    "tags": [
+      "户外",
+      "休闲"
+    ],
+    "note": "保留帽檐与拼接。"
+  },
+  {
+    "id": "example-lookbook-pair",
+    "name": "复古白球鞋",
+    "category": "shoes",
+    "color": "#d9d8c5",
+    "seasons": [
+      "春",
+      "夏",
+      "秋",
+      "冬"
+    ],
+    "tags": [
+      "户外",
+      "轻便"
+    ],
+    "note": "鞋身浅色，侧面有绿色拼接。"
+  }
+]

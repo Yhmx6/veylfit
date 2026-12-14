@@ -14,6 +14,15 @@ def checksum(data):
 def payload(profile):
     return {k: v for k, v in profile.items() if k not in ('revision', 'content_hash')}
 
+def profile_inputs(content):
+    """Navigating the wizard does not make a new person or change old signatures."""
+    fields = dict(content)
+    if fields.get('intake'):
+        intake = dict(fields['intake'])
+        intake['state'] = {k: v for k, v in intake['state'].items() if k != 'step'}
+        fields['intake'] = intake
+    return fields
+
 def validate_profile(profile, assets):
     if profile.get('schema') != SCHEMA or not isinstance(profile.get('profile_id'), str):
         raise ValueError('人物档案格式不支持。')
@@ -79,7 +88,7 @@ class PersonProfile:
         history = self.state.setdefault('profile_history', [])
         if old:
             validate_profile(old, self.assets)
-        if old is None or payload(old) != content:
+        if old is None or profile_inputs(payload(old)) != profile_inputs(content):
             if old: history.append(deepcopy(old))
             self.state['person_profile'] = dict(content, revision=old['revision'] + 1 if old else 1,
                                                  content_hash=checksum(content))
@@ -132,6 +141,21 @@ class PersonProfile:
         blobs = {k: image_bytes(v) for k, v in photos.items()}
         record = dict(state=clean, photos={k: digest(v) for k, v in blobs.items()},
                       report=deepcopy(result[1]) if result else None)
+        # The standalone intake stores JPEG. The unified archive stores lossless
+        # PNG of the same pixels. Rebind only after validating the source bytes.
+        import photo_fit
+        height = None
+        if clean.get('photo_fit') or result:
+            height = flow.basic_values(clean)['height_cm']
+        if clean.get('photo_fit'):
+            photo_fit.validate(clean['photo_fit'], photos, height)
+            clean['photo_fit']['photo_hashes'] = dict(record['photos'])
+        if result:
+            proposal = record['report'].get('photo_fit_proposal')
+            if proposal:
+                photo_fit.validate(proposal, photos, height)
+                proposal['photo_hashes'] = dict(record['photos'])
+            record['report']['input_fingerprint'] = flow.fingerprint(clean, blobs)
         old = self.state.get('intake_record')
         def meaning(item):
             if item is None: return None
@@ -151,7 +175,8 @@ class PersonProfile:
             self.state.pop('fit_advice', None)
         elif old and not result:
             record['report'] = deepcopy(old.get('report'))
-            record['body_model'] = deepcopy(old.get('body_model'))
+            if 'body_model' in old:
+                record['body_model'] = deepcopy(old['body_model'])
         for blob in blobs.values(): self.assets[digest(blob)] = blob
         if geometry is not None:self.resources[digest(geometry)]=geometry
         self.state['intake_record'] = record
@@ -162,4 +187,11 @@ class PersonProfile:
     def restore_intake(self):
         record = self.state.get('intake_record')
         if not record: return None
-        return deepcopy(record['state']), {k: self.assets[v] for k, v in record['photos'].items()}
+        state = deepcopy(record['state'])
+        photos = {k: self.assets[v] for k, v in record['photos'].items()}
+        # Old v0.2.1 archives have no original JPEG bytes to prove the match.
+        # Keep their stored model/history intact and request a fresh review only
+        # if the user elects to recompute the body from the archived photos.
+        if state.get('photo_fit') and state['photo_fit']['photo_hashes'] != record['photos']:
+            state['photo_fit'] = None
+        return state, photos
