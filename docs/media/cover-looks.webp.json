@@ -1,0 +1,3 @@
+{
+  "prompt": "映衣间 · 试穿画册封面。用 ui/art/portraits.mjs 排版四组同角度试穿中的各一幅、品牌标志与标题。 人像和服装是 OpenAI Imagegen 合成的虚构示例，源图与提示词见 src/veylfit/studio_assets/portraits/。"
+}

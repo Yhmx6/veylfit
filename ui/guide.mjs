@@ -52,7 +52,7 @@ const bundle = await build({
   target: 'chrome109',
   format: 'iife',
   platform: 'browser',
-  loader: { '.svg': 'dataurl', '.woff2': 'dataurl' },
+  loader: { '.svg': 'dataurl', '.woff2': 'dataurl', '.webp': 'dataurl' },
   legalComments: 'inline',
   outfile: 'guide.js',
   define: { 'process.env.NODE_ENV': '"production"' },
@@ -62,7 +62,7 @@ const css = bundle.outputFiles.find((f) => f.path.endsWith('.css')).text
 const data = JSON.stringify({ samples, sources, version, notices, showcase }).replace(/</g, '\\u003c')
 const hash = createHash('sha256').update(js).digest('base64')
 const mark = (await readFile(resolve(ui, 'art/mark.svg'))).toString('base64')
-const title = showcase ? '映衣间 · 用 29 件示例衣物试搭一套' : '映衣间 · 离线试搭与使用指引'
+const title = showcase ? '映衣间 · 不同身形，同角度看穿搭' : '映衣间 · 离线试穿对照与使用指引'
 const doc =
   '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">' +
   "<meta http-equiv=\"Content-Security-Policy\" content=\"default-src 'none'; img-src data:; font-src data:; style-src 'unsafe-inline'; script-src 'sha256-" +
@@ -71,12 +71,12 @@ const doc =
   '<title>' +
   title +
   '</title><meta name="theme-color" content="#772738">' +
-  '<meta name="description" content="挑一件外套，保留喜欢的裤子和鞋。用映衣间的示例衣橱换款、比较、下载自己的穿搭卡。">' +
+  '<meta name="description" content="走路、坐下、抬手、站立。同一个人、同一个角度，比较两款衣服。四组虚拟示例可直接体验，不需要提交照片。">' +
   '<link rel="icon" href="data:image/svg+xml;base64,' +
   mark +
   '"><style>' +
   css +
-  '</style></head><body><div id="root">正在打开示例衣橱…</div>' +
+  '</style></head><body><div id="root">正在打开试衣间…</div>' +
   '<noscript>请在启用 JavaScript 的现代浏览器中打开这份本机试搭手册。</noscript>' +
   '<script id="guide-data" type="application/json">' +
   data +

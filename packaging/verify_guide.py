@@ -70,7 +70,12 @@ def verify(data: bytes, site: bool = False):
         hashlib.sha256(base64.b64decode(raw, validate=True)).hexdigest()
         for raw in re.findall(r"data:[a-zA-Z0-9+./-]+;base64,([a-zA-Z0-9+/=]+)", html)
     ]
-    if sorted(hashes) != sorted([*keys, font, logo]):
+    # The original 0.3.0 Pages commit predates the try-on photographs.
+    portraits = [] if contents.get("version") == "0.3.0" else [
+        approved[f"studio_assets/portraits/{name}.webp"]["sha256"]
+        for name in ("walk", "cafe", "books", "studio", "pieces")
+    ]
+    if sorted(hashes) != sorted([*keys, font, logo, *portraits]):
         raise ValueError("手册包含未审查的内嵌文件。")
     for path in ("LICENSE", "licenses/studio/frontend.txt", "licenses/studio/notoserifsc/OFL.txt"):
         if (ROOT / path).read_text("utf-8").strip() not in contents["notices"].replace("\r\n", "\n"):
@@ -85,4 +90,4 @@ if __name__ == "__main__":
     args = parser.parse_args()
     filename = args.file or (ROOT / "build" / ("site/index.html" if args.site else "guide/快速上手.html"))
     count = verify(filename.read_bytes(), args.site)
-    print(f"已核对 {count} 件公开示例、标题子集、标志、脚本摘要及许可。")
+    print(f"已核对 {count} 件示例单品、试穿素材清单、标题子集、标志、脚本摘要及许可。")

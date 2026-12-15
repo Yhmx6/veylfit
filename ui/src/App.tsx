@@ -10,8 +10,10 @@ import {
   ArrowDownToLine,
   Pin,
   PinOff,
+  ArrowRight,
 } from 'lucide-react'
 import { Board } from './Board'
+import { Fitting, readyPortraits, type PersonalChoice } from './Fitting'
 import { GlobalMessages, IconButton } from './shared'
 import { useStudio } from './state'
 import { call, asset } from './bridge'
@@ -20,6 +22,7 @@ import { Screens, Popups } from './Screens'
 import mark from '../art/mark.svg'
 
 const routes: Record<Route, string> = {
+  fitting: '试衣间',
   board: '搭配台',
   closet: '衣橱',
   collection: '搭配册',
@@ -52,7 +55,7 @@ function Topbar() {
       <a className="skip" href="#view">
         跳到工作区
       </a>
-      <button type="button" className="brand" onClick={() => s.go('board')} aria-label="映衣间搭配台">
+      <button type="button" className="brand" onClick={() => s.go('fitting')} aria-label="映衣间首页">
         <img src={mark} alt="" />
         <span className="brand-name">
           <strong>映衣间</strong>
@@ -160,6 +163,53 @@ function Topbar() {
   )
 }
 
+function DressingRoom() {
+  const s = useStudio()
+  const job = s.jobs.find((j) => j.results.length > 0)
+  const personal: PersonalChoice[] = job
+    ? [
+        { name: '本人参考', photo: job.person },
+        ...s.jobs
+          .filter((j) => j.person === job.person && j.angle === job.angle)
+          .flatMap((j) =>
+            [...j.results]
+              .reverse()
+              .map((r, i) => ({
+                photo: r.asset,
+                job: j.id,
+                result: r.id,
+                name: j.name + (j.results.length > 1 ? ' · ' + (j.results.length - i) : ''),
+              })),
+          ),
+      ]
+    : []
+  return (
+    <Fitting personal={personal} onRecord={(entry) => s.toJob(entry.job!, entry.result!)}>
+      {s.person.status === 'ready' || s.person.quick ? (
+        <button className="button primary" onClick={() => void s.go('board')}>
+          选择衣物
+          <ArrowRight />
+        </button>
+      ) : (
+        <button
+          className="button primary"
+          onClick={() => {
+            s.setPersonTab('overview')
+            void s.go('person')
+          }}
+        >
+          建立我的形象
+          <ArrowRight />
+        </button>
+      )}
+      <button className="button" onClick={() => s.run(() => s.openPerson())}>
+        <FolderOpen />
+        打开档案
+      </button>
+    </Fitting>
+  )
+}
+
 export function App() {
   const s = useStudio()
   const init = useRef(false)
@@ -172,7 +222,7 @@ export function App() {
       .filter((p) => !p.archived && (s.filter === 'all' || s.filter === p.category))
       .slice(0, 8)
       .map((p) => asset('closet', p.asset))
-    void Promise.allSettled([...visible, ...shelf])
+    void Promise.allSettled([readyPortraits(), ...visible, ...shelf])
       .then(() => document.fonts.ready)
       .then(() => {
         requestAnimationFrame(() => {
@@ -183,7 +233,13 @@ export function App() {
   return (
     <div className="shell">
       <Topbar />
-      {s.page === 'board' ? <Board /> : <Screens />}
+      {s.page === 'fitting' ? (
+        <DressingRoom key={s.person.epoch} />
+      ) : s.page === 'board' ? (
+        <Board />
+      ) : (
+        <Screens />
+      )}
       {s.writeState === 'failed' && (
         <button className="save-failure" onClick={() => s.run(s.flushDraft)}>
           草稿尚未存好，点击重试

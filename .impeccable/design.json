@@ -1,329 +1,479 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-14T20:05:49.367Z",
+  "generatedAt": "2026-12-15T02:58:38.029Z",
   "title": "Design System: 映衣间 · Veylfit",
   "extensions": {
     "colorMeta": {
-      "wine": {
+      "fit-pine": {
         "role": "primary",
-        "displayName": "枣红",
+        "displayName": "深松绿",
+        "canonical": "#19483e",
         "tonalRamp": [
-          "oklch(15% 0.0258 11)",
-          "oklch(26% 0.065 11)",
-          "oklch(38% 0.0998 11)",
-          "oklch(49% 0.1121 11)",
-          "oklch(61% 0.1076 11)",
-          "oklch(72% 0.0863 11)",
-          "oklch(84% 0.0471 11)",
-          "oklch(95% 0.0146 11)"
+          "oklch(15% 0.0193 176.77)",
+          "oklch(26% 0.0334 176.77)",
+          "oklch(38% 0.0488 176.77)",
+          "oklch(49% 0.0539 176.77)",
+          "oklch(61% 0.0501 176.77)",
+          "oklch(72% 0.0360 176.77)",
+          "oklch(84% 0.0205 176.77)",
+          "oklch(95% 0.0064 176.77)"
+        ]
+      },
+      "fit-forest": {
+        "role": "primary",
+        "displayName": "深林绿",
+        "canonical": "#113c33",
+        "tonalRamp": [
+          "oklch(15% 0.0178 176.58)",
+          "oklch(26% 0.0308 176.58)",
+          "oklch(38% 0.0450 176.58)",
+          "oklch(49% 0.0498 176.58)",
+          "oklch(61% 0.0462 176.58)",
+          "oklch(72% 0.0332 176.58)",
+          "oklch(84% 0.0190 176.58)",
+          "oklch(95% 0.0059 176.58)"
+        ]
+      },
+      "fit-tint": {
+        "role": "primary",
+        "displayName": "浅松绿",
+        "canonical": "#e6eee9",
+        "tonalRamp": [
+          "oklch(15% 0.0039 158.84)",
+          "oklch(26% 0.0067 158.84)",
+          "oklch(38% 0.0098 158.84)",
+          "oklch(49% 0.0108 158.84)",
+          "oklch(61% 0.0100 158.84)",
+          "oklch(72% 0.0072 158.84)",
+          "oklch(84% 0.0041 158.84)",
+          "oklch(95% 0.0013 158.84)"
+        ]
+      },
+      "fit-ink": {
+        "role": "neutral",
+        "displayName": "墨绿黑",
+        "canonical": "#1e2925",
+        "tonalRamp": [
+          "oklch(15% 0.0061 170.77)",
+          "oklch(26% 0.0105 170.77)",
+          "oklch(38% 0.0154 170.77)",
+          "oklch(49% 0.0170 170.77)",
+          "oklch(61% 0.0158 170.77)",
+          "oklch(72% 0.0113 170.77)",
+          "oklch(84% 0.0065 170.77)",
+          "oklch(95% 0.0020 170.77)"
+        ]
+      },
+      "fit-label": {
+        "role": "neutral",
+        "displayName": "暖灰褐",
+        "canonical": "#665f57",
+        "tonalRamp": [
+          "oklch(15% 0.0055 71.15)",
+          "oklch(26% 0.0095 71.15)",
+          "oklch(38% 0.0139 71.15)",
+          "oklch(49% 0.0154 71.15)",
+          "oklch(61% 0.0143 71.15)",
+          "oklch(72% 0.0103 71.15)",
+          "oklch(84% 0.0059 71.15)",
+          "oklch(95% 0.0018 71.15)"
+        ]
+      },
+      "fit-ground": {
+        "role": "neutral",
+        "displayName": "画册暖白",
+        "canonical": "#faf9f6",
+        "tonalRamp": [
+          "oklch(15% 0.0015 91.45)",
+          "oklch(26% 0.0025 91.45)",
+          "oklch(38% 0.0037 91.45)",
+          "oklch(49% 0.0041 91.45)",
+          "oklch(61% 0.0038 91.45)",
+          "oklch(72% 0.0027 91.45)",
+          "oklch(84% 0.0016 91.45)",
+          "oklch(95% 0.0005 91.45)"
+        ]
+      },
+      "wine": {
+        "role": "secondary",
+        "displayName": "枣红",
+        "canonical": "#772738",
+        "tonalRamp": [
+          "oklch(15% 0.0400 11.01)",
+          "oklch(26% 0.0694 11.01)",
+          "oklch(38% 0.1014 11.01)",
+          "oklch(49% 0.1121 11.01)",
+          "oklch(61% 0.1041 11.01)",
+          "oklch(72% 0.0747 11.01)",
+          "oklch(84% 0.0427 11.01)",
+          "oklch(95% 0.0133 11.01)"
         ]
       },
       "wine-dark": {
-        "role": "primary",
+        "role": "secondary",
         "displayName": "深枣红",
+        "canonical": "#5f1626",
         "tonalRamp": [
-          "oklch(15% 0.0241 12.5)",
-          "oklch(26% 0.0607 12.5)",
-          "oklch(38% 0.0931 12.5)",
-          "oklch(49% 0.1046 12.5)",
-          "oklch(61% 0.1004 12.5)",
-          "oklch(72% 0.0806 12.5)",
-          "oklch(84% 0.0439 12.5)",
-          "oklch(95% 0.0136 12.5)"
+          "oklch(15% 0.0374 12.45)",
+          "oklch(26% 0.0648 12.45)",
+          "oklch(38% 0.0947 12.45)",
+          "oklch(49% 0.1046 12.45)",
+          "oklch(61% 0.0972 12.45)",
+          "oklch(72% 0.0698 12.45)",
+          "oklch(84% 0.0399 12.45)",
+          "oklch(95% 0.0125 12.45)"
         ]
       },
       "wine-tint": {
-        "role": "primary",
-        "displayName": "浅枣红",
+        "role": "secondary",
+        "displayName": "淡枣红",
+        "canonical": "#f6e9e6",
         "tonalRamp": [
-          "oklch(15% 0.0034 33.1)",
-          "oklch(26% 0.0086 33.1)",
-          "oklch(38% 0.0131 33.1)",
-          "oklch(49% 0.0148 33.1)",
-          "oklch(61% 0.0142 33.1)",
-          "oklch(72% 0.0114 33.1)",
-          "oklch(84% 0.0062 33.1)",
-          "oklch(95% 0.0019 33.1)"
+          "oklch(15% 0.0053 33.07)",
+          "oklch(26% 0.0091 33.07)",
+          "oklch(38% 0.0133 33.07)",
+          "oklch(49% 0.0148 33.07)",
+          "oklch(61% 0.0137 33.07)",
+          "oklch(72% 0.0098 33.07)",
+          "oklch(84% 0.0056 33.07)",
+          "oklch(95% 0.0018 33.07)"
         ]
       },
       "pine": {
-        "role": "secondary",
-        "displayName": "松绿",
+        "role": "primary",
+        "displayName": "工作区松绿",
+        "canonical": "#205e4b",
         "tonalRamp": [
-          "oklch(15% 0.0163 169.4)",
-          "oklch(26% 0.0412 169.4)",
-          "oklch(38% 0.0633 169.4)",
-          "oklch(49% 0.0711 169.4)",
-          "oklch(61% 0.0682 169.4)",
-          "oklch(72% 0.0547 169.4)",
-          "oklch(84% 0.0298 169.4)",
-          "oklch(95% 0.0092 169.4)"
+          "oklch(15% 0.0254 169.45)",
+          "oklch(26% 0.0440 169.45)",
+          "oklch(38% 0.0643 169.45)",
+          "oklch(49% 0.0711 169.45)",
+          "oklch(61% 0.0660 169.45)",
+          "oklch(72% 0.0474 169.45)",
+          "oklch(84% 0.0271 169.45)",
+          "oklch(95% 0.0085 169.45)"
         ]
       },
       "pine-tint": {
-        "role": "secondary",
-        "displayName": "浅松绿",
+        "role": "primary",
+        "displayName": "工作区浅松绿",
+        "canonical": "#e4eee8",
         "tonalRamp": [
-          "oklch(15% 0.0031 159.9)",
-          "oklch(26% 0.0077 159.9)",
-          "oklch(38% 0.0118 159.9)",
-          "oklch(49% 0.0133 159.9)",
-          "oklch(61% 0.0128 159.9)",
-          "oklch(72% 0.0102 159.9)",
-          "oklch(84% 0.0056 159.9)",
-          "oklch(95% 0.0017 159.9)"
+          "oklch(15% 0.0047 159.91)",
+          "oklch(26% 0.0082 159.91)",
+          "oklch(38% 0.0120 159.91)",
+          "oklch(49% 0.0133 159.91)",
+          "oklch(61% 0.0123 159.91)",
+          "oklch(72% 0.0089 159.91)",
+          "oklch(84% 0.0051 159.91)",
+          "oklch(95% 0.0016 159.91)"
         ]
       },
       "amber": {
         "role": "secondary",
-        "displayName": "琥珀色",
+        "displayName": "琥珀",
+        "canonical": "#815014",
         "tonalRamp": [
-          "oklch(15% 0.0222 65.9)",
-          "oklch(26% 0.0561 65.9)",
-          "oklch(38% 0.0861 65.9)",
-          "oklch(49% 0.0967 65.9)",
-          "oklch(61% 0.0928 65.9)",
-          "oklch(72% 0.0745 65.9)",
-          "oklch(84% 0.0406 65.9)",
-          "oklch(95% 0.0126 65.9)"
+          "oklch(15% 0.0345 65.88)",
+          "oklch(26% 0.0599 65.88)",
+          "oklch(38% 0.0875 65.88)",
+          "oklch(49% 0.0967 65.88)",
+          "oklch(61% 0.0898 65.88)",
+          "oklch(72% 0.0645 65.88)",
+          "oklch(84% 0.0368 65.88)",
+          "oklch(95% 0.0115 65.88)"
         ]
       },
       "amber-tint": {
         "role": "secondary",
-        "displayName": "浅琥珀色",
+        "displayName": "浅琥珀",
+        "canonical": "#f8efd9",
         "tonalRamp": [
-          "oklch(15% 0.007 88.4)",
-          "oklch(26% 0.0177 88.4)",
-          "oklch(38% 0.0272 88.4)",
-          "oklch(49% 0.0306 88.4)",
-          "oklch(61% 0.0293 88.4)",
-          "oklch(72% 0.0235 88.4)",
-          "oklch(84% 0.0128 88.4)",
-          "oklch(95% 0.004 88.4)"
+          "oklch(15% 0.0109 88.37)",
+          "oklch(26% 0.0189 88.37)",
+          "oklch(38% 0.0276 88.37)",
+          "oklch(49% 0.0306 88.37)",
+          "oklch(61% 0.0284 88.37)",
+          "oklch(72% 0.0204 88.37)",
+          "oklch(84% 0.0116 88.37)",
+          "oklch(95% 0.0036 88.37)"
         ]
       },
       "danger": {
         "role": "secondary",
         "displayName": "警示红",
+        "canonical": "#a72e2f",
         "tonalRamp": [
-          "oklch(15% 0.0362 24.8)",
-          "oklch(26% 0.0913 24.8)",
-          "oklch(38% 0.1402 24.8)",
-          "oklch(49% 0.1575 24.8)",
-          "oklch(61% 0.1512 24.8)",
-          "oklch(72% 0.1213 24.8)",
-          "oklch(84% 0.0661 24.8)",
-          "oklch(95% 0.0205 24.8)"
+          "oklch(15% 0.0562 24.76)",
+          "oklch(26% 0.0975 24.76)",
+          "oklch(38% 0.1425 24.76)",
+          "oklch(49% 0.1575 24.76)",
+          "oklch(61% 0.1462 24.76)",
+          "oklch(72% 0.1050 24.76)",
+          "oklch(84% 0.0600 24.76)",
+          "oklch(95% 0.0187 24.76)"
         ]
       },
       "danger-tint": {
         "role": "secondary",
         "displayName": "浅警示红",
+        "canonical": "#f9e9e8",
         "tonalRamp": [
-          "oklch(15% 0.004 21.8)",
-          "oklch(26% 0.0102 21.8)",
-          "oklch(38% 0.0156 21.8)",
-          "oklch(49% 0.0175 21.8)",
-          "oklch(61% 0.0168 21.8)",
-          "oklch(72% 0.0135 21.8)",
-          "oklch(84% 0.0074 21.8)",
-          "oklch(95% 0.0023 21.8)"
-        ]
-      },
-      "ink": {
-        "role": "neutral",
-        "displayName": "深墨",
-        "tonalRamp": [
-          "oklch(15% 0.0014 17.5)",
-          "oklch(26% 0.0035 17.5)",
-          "oklch(38% 0.0054 17.5)",
-          "oklch(49% 0.006 17.5)",
-          "oklch(61% 0.0058 17.5)",
-          "oklch(72% 0.0046 17.5)",
-          "oklch(84% 0.0025 17.5)",
-          "oklch(95% 0.0008 17.5)"
-        ]
-      },
-      "soft": {
-        "role": "neutral",
-        "displayName": "暖灰",
-        "tonalRamp": [
-          "oklch(15% 0.003 63.1)",
-          "oklch(26% 0.0077 63.1)",
-          "oklch(38% 0.0118 63.1)",
-          "oklch(49% 0.0132 63.1)",
-          "oklch(61% 0.0127 63.1)",
-          "oklch(72% 0.0102 63.1)",
-          "oklch(84% 0.0056 63.1)",
-          "oklch(95% 0.0017 63.1)"
-        ]
-      },
-      "muted": {
-        "role": "neutral",
-        "displayName": "浅墨",
-        "tonalRamp": [
-          "oklch(15% 0.0039 64.1)",
-          "oklch(26% 0.0098 64.1)",
-          "oklch(38% 0.015 64.1)",
-          "oklch(49% 0.0168 64.1)",
-          "oklch(61% 0.0162 64.1)",
-          "oklch(72% 0.013 64.1)",
-          "oklch(84% 0.0071 64.1)",
-          "oklch(95% 0.0022 64.1)"
+          "oklch(15% 0.0063 21.81)",
+          "oklch(26% 0.0108 21.81)",
+          "oklch(38% 0.0158 21.81)",
+          "oklch(49% 0.0175 21.81)",
+          "oklch(61% 0.0163 21.81)",
+          "oklch(72% 0.0117 21.81)",
+          "oklch(84% 0.0067 21.81)",
+          "oklch(95% 0.0021 21.81)"
         ]
       },
       "paper": {
         "role": "neutral",
-        "displayName": "暖白纸",
+        "displayName": "纸白",
+        "canonical": "#fffdfa",
         "tonalRamp": [
-          "oklch(15% 0.001 78.3)",
-          "oklch(26% 0.0026 78.3)",
-          "oklch(38% 0.004 78.3)",
-          "oklch(49% 0.0045 78.3)",
-          "oklch(61% 0.0043 78.3)",
-          "oklch(72% 0.0035 78.3)",
-          "oklch(84% 0.0019 78.3)",
-          "oklch(95% 0.0006 78.3)"
+          "oklch(15% 0.0016 78.30)",
+          "oklch(26% 0.0028 78.30)",
+          "oklch(38% 0.0041 78.30)",
+          "oklch(49% 0.0045 78.30)",
+          "oklch(61% 0.0042 78.30)",
+          "oklch(72% 0.0030 78.30)",
+          "oklch(84% 0.0017 78.30)",
+          "oklch(95% 0.0005 78.30)"
         ]
       },
       "canvas": {
         "role": "neutral",
         "displayName": "米白",
+        "canonical": "#fcfaf6",
         "tonalRamp": [
-          "oklch(15% 0.0013 84.6)",
-          "oklch(26% 0.0033 84.6)",
-          "oklch(38% 0.0051 84.6)",
-          "oklch(49% 0.0057 84.6)",
-          "oklch(61% 0.0055 84.6)",
-          "oklch(72% 0.0044 84.6)",
-          "oklch(84% 0.0024 84.6)",
-          "oklch(95% 0.0007 84.6)"
+          "oklch(15% 0.0020 84.57)",
+          "oklch(26% 0.0035 84.57)",
+          "oklch(38% 0.0052 84.57)",
+          "oklch(49% 0.0057 84.57)",
+          "oklch(61% 0.0053 84.57)",
+          "oklch(72% 0.0038 84.57)",
+          "oklch(84% 0.0022 84.57)",
+          "oklch(95% 0.0007 84.57)"
         ]
       },
       "oat": {
         "role": "neutral",
         "displayName": "燕麦色",
+        "canonical": "#f8f3e9",
         "tonalRamp": [
-          "oklch(15% 0.0033 84.6)",
-          "oklch(26% 0.0083 84.6)",
-          "oklch(38% 0.0127 84.6)",
-          "oklch(49% 0.0143 84.6)",
-          "oklch(61% 0.0137 84.6)",
-          "oklch(72% 0.011 84.6)",
-          "oklch(84% 0.006 84.6)",
-          "oklch(95% 0.0019 84.6)"
-        ]
-      },
-      "linen": {
-        "role": "neutral",
-        "displayName": "亚麻色",
-        "tonalRamp": [
-          "oklch(15% 0.0026 84.6)",
-          "oklch(26% 0.0067 84.6)",
-          "oklch(38% 0.0102 84.6)",
-          "oklch(49% 0.0115 84.6)",
-          "oklch(61% 0.011 84.6)",
-          "oklch(72% 0.0088 84.6)",
-          "oklch(84% 0.0048 84.6)",
-          "oklch(95% 0.0015 84.6)"
+          "oklch(15% 0.0051 84.58)",
+          "oklch(26% 0.0088 84.58)",
+          "oklch(38% 0.0129 84.58)",
+          "oklch(49% 0.0143 84.58)",
+          "oklch(61% 0.0133 84.58)",
+          "oklch(72% 0.0095 84.58)",
+          "oklch(84% 0.0054 84.58)",
+          "oklch(95% 0.0017 84.58)"
         ]
       },
       "pure": {
         "role": "neutral",
         "displayName": "纯白",
+        "canonical": "#fff",
         "tonalRamp": [
-          "oklch(15% 0 0)",
-          "oklch(26% 0 0)",
-          "oklch(38% 0 0)",
-          "oklch(49% 0 0)",
-          "oklch(61% 0 0)",
-          "oklch(72% 0 0)",
-          "oklch(84% 0 0)",
-          "oklch(95% 0 0)"
+          "oklch(15% 0.0000 0.00)",
+          "oklch(26% 0.0000 0.00)",
+          "oklch(38% 0.0000 0.00)",
+          "oklch(49% 0.0000 0.00)",
+          "oklch(61% 0.0000 0.00)",
+          "oklch(72% 0.0000 0.00)",
+          "oklch(84% 0.0000 0.00)",
+          "oklch(95% 0.0000 0.00)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "深墨",
+        "canonical": "#272323",
+        "tonalRamp": [
+          "oklch(15% 0.0022 17.55)",
+          "oklch(26% 0.0037 17.55)",
+          "oklch(38% 0.0055 17.55)",
+          "oklch(49% 0.0060 17.55)",
+          "oklch(61% 0.0056 17.55)",
+          "oklch(72% 0.0040 17.55)",
+          "oklch(84% 0.0023 17.55)",
+          "oklch(95% 0.0007 17.55)"
+        ]
+      },
+      "soft": {
+        "role": "neutral",
+        "displayName": "灰褐",
+        "canonical": "#5e5751",
+        "tonalRamp": [
+          "oklch(15% 0.0047 63.13)",
+          "oklch(26% 0.0082 63.13)",
+          "oklch(38% 0.0120 63.13)",
+          "oklch(49% 0.0132 63.13)",
+          "oklch(61% 0.0123 63.13)",
+          "oklch(72% 0.0088 63.13)",
+          "oklch(84% 0.0050 63.13)",
+          "oklch(95% 0.0016 63.13)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "浅墨",
+        "canonical": "#70675f",
+        "tonalRamp": [
+          "oklch(15% 0.0060 64.11)",
+          "oklch(26% 0.0104 64.11)",
+          "oklch(38% 0.0152 64.11)",
+          "oklch(49% 0.0168 64.11)",
+          "oklch(61% 0.0156 64.11)",
+          "oklch(72% 0.0112 64.11)",
+          "oklch(84% 0.0064 64.11)",
+          "oklch(95% 0.0020 64.11)"
         ]
       },
       "faint": {
         "role": "neutral",
-        "displayName": "浅灰米",
+        "displayName": "浅底",
+        "canonical": "#f1ede6",
         "tonalRamp": [
-          "oklch(15% 0.0024 81.8)",
-          "oklch(26% 0.006 81.8)",
-          "oklch(38% 0.0092 81.8)",
-          "oklch(49% 0.0103 81.8)",
-          "oklch(61% 0.0099 81.8)",
-          "oklch(72% 0.0079 81.8)",
-          "oklch(84% 0.0043 81.8)",
-          "oklch(95% 0.0013 81.8)"
+          "oklch(15% 0.0037 81.79)",
+          "oklch(26% 0.0064 81.79)",
+          "oklch(38% 0.0093 81.79)",
+          "oklch(49% 0.0103 81.79)",
+          "oklch(61% 0.0096 81.79)",
+          "oklch(72% 0.0069 81.79)",
+          "oklch(84% 0.0039 81.79)",
+          "oklch(95% 0.0012 81.79)"
         ]
       },
       "rule": {
         "role": "neutral",
-        "displayName": "浅褐细线",
+        "displayName": "分区细线",
+        "canonical": "#e2dbd1",
         "tonalRamp": [
-          "oklch(15% 0.0036 77.1)",
-          "oklch(26% 0.009 77.1)",
-          "oklch(38% 0.0138 77.1)",
-          "oklch(49% 0.0155 77.1)",
-          "oklch(61% 0.0149 77.1)",
-          "oklch(72% 0.012 77.1)",
-          "oklch(84% 0.0065 77.1)",
-          "oklch(95% 0.002 77.1)"
+          "oklch(15% 0.0056 77.06)",
+          "oklch(26% 0.0096 77.06)",
+          "oklch(38% 0.0141 77.06)",
+          "oklch(49% 0.0155 77.06)",
+          "oklch(61% 0.0144 77.06)",
+          "oklch(72% 0.0104 77.06)",
+          "oklch(84% 0.0059 77.06)",
+          "oklch(95% 0.0019 77.06)"
         ]
       },
       "rule-dark": {
         "role": "neutral",
-        "displayName": "深褐细线",
+        "displayName": "字段边线",
+        "canonical": "#cfc5b9",
         "tonalRamp": [
-          "oklch(15% 0.0046 72.5)",
-          "oklch(26% 0.0116 72.5)",
-          "oklch(38% 0.0178 72.5)",
-          "oklch(49% 0.02 72.5)",
-          "oklch(61% 0.0192 72.5)",
-          "oklch(72% 0.0154 72.5)",
-          "oklch(84% 0.0084 72.5)",
-          "oklch(95% 0.0026 72.5)"
+          "oklch(15% 0.0071 72.54)",
+          "oklch(26% 0.0124 72.54)",
+          "oklch(38% 0.0181 72.54)",
+          "oklch(49% 0.0200 72.54)",
+          "oklch(61% 0.0185 72.54)",
+          "oklch(72% 0.0133 72.54)",
+          "oklch(84% 0.0076 72.54)",
+          "oklch(95% 0.0024 72.54)"
+        ]
+      },
+      "fit-track": {
+        "role": "neutral",
+        "displayName": "分段底",
+        "canonical": "#edece7",
+        "tonalRamp": [
+          "oklch(15% 0.0024 97.35)",
+          "oklch(26% 0.0042 97.35)",
+          "oklch(38% 0.0061 97.35)",
+          "oklch(49% 0.0068 97.35)",
+          "oklch(61% 0.0063 97.35)",
+          "oklch(72% 0.0045 97.35)",
+          "oklch(84% 0.0026 97.35)",
+          "oklch(95% 0.0008 97.35)"
         ]
       }
     },
     "typographyMeta": {
       "display": {
-        "displayName": "页面标题",
-        "purpose": "衣橱、搭配册等页面的名称。"
-      },
-      "look-title": {
-        "displayName": "搭配名",
-        "purpose": "平铺图上方可编辑的搭配名称。"
+        "displayName": "试衣标题",
+        "purpose": "宽屏右栏的“试穿对照”和“我的试穿”。"
       },
       "headline": {
-        "displayName": "栏标题",
-        "purpose": "衣橱和本套清单的分区标题。"
+        "displayName": "场景名称",
+        "purpose": "双图上方的日常动作或同角度对照标题。"
       },
       "title": {
-        "displayName": "小标题",
-        "purpose": "区分同一栏内的相关操作。"
+        "displayName": "分组标题",
+        "purpose": "人物与动作、换一件和选择对照图。"
       },
       "body": {
         "displayName": "正文",
-        "purpose": "说明和常规内容。"
+        "purpose": "工作区文字及说明。"
+      },
+      "intro": {
+        "displayName": "引言",
+        "purpose": "宽屏试衣标题下的短段落。"
       },
       "label": {
-        "displayName": "辅助文字",
-        "purpose": "件数与字段补充说明。"
+        "displayName": "来源标记",
+        "purpose": "场景旁边的体态与 AI 虚拟示例标识。"
+      },
+      "note": {
+        "displayName": "观察提示",
+        "purpose": "随动作更新的衣物观察建议。"
       },
       "button": {
         "displayName": "操作文字",
-        "purpose": "常规按钮。"
+        "purpose": "试衣间和工作区的常规按钮。"
+      },
+      "segment": {
+        "displayName": "分段选项",
+        "purpose": "尚未选取的取景和替换侧选项。"
+      },
+      "segment-selected": {
+        "displayName": "当前选项",
+        "purpose": "白底分段中选中的取景或替换侧。"
+      },
+      "side-letter": {
+        "displayName": "左右标记",
+        "purpose": "照片左上角的 A 和 B。"
       },
       "field": {
         "displayName": "输入内容",
-        "purpose": "表单值和占位提示。"
+        "purpose": "搭配名称等文字字段。"
+      },
+      "look-title": {
+        "displayName": "搭配名",
+        "purpose": "Windows 搭配台的可编辑标题。"
       },
       "piece-number": {
         "displayName": "单品编号",
-        "purpose": "将画布上的衣物和清单色票配对。"
+        "purpose": "平铺图与清单之间的编号索引。"
       }
     },
     "shadows": [
+      {
+        "name": "fit-segment-selected",
+        "value": "0 1px 3px #33271615",
+        "purpose": "取景和换侧按钮中白色选中项的轻微投影。"
+      },
+      {
+        "name": "fit-swatch",
+        "value": "0 0 0 1px #3326190a",
+        "purpose": "动作与衣物小样的常态轮廓。"
+      },
+      {
+        "name": "fit-swatch-hover",
+        "value": "0 0 0 2px #92a59b",
+        "purpose": "鼠标悬停在未选中的小样上。"
+      },
+      {
+        "name": "fit-swatch-selected",
+        "value": "0 0 0 2px var(--fit-ground, #faf9f6), 0 0 0 4px var(--fit-pine, #19483e)",
+        "purpose": "先留出画册底色，再用深松绿标出待替换侧或当前动作。"
+      },
       {
         "name": "lift",
         "value": "0 8px 32px #39251d18, 0 2px 5px #39251d0c",
@@ -357,6 +507,21 @@
     ],
     "motion": [
       {
+        "name": "fit-show",
+        "value": "0.23s ease-out",
+        "purpose": "虚拟示例换图时从 55% 不透明度淡入。"
+      },
+      {
+        "name": "fit-zoom",
+        "value": "0.34s cubic-bezier(0.18, 0.86, 0.23, 1)",
+        "purpose": "两幅图同步缩放，取景中心由场景和部位决定。"
+      },
+      {
+        "name": "fit-swatch",
+        "value": "0.16s",
+        "purpose": "动作和衣物缩略图的轮廓变化。"
+      },
+      {
         "name": "ease",
         "value": "cubic-bezier(0.2, 0.75, 0.23, 1)",
         "purpose": "控件过渡与弹窗共用的缓动曲线。"
@@ -389,56 +554,112 @@
     ],
     "breakpoints": [
       {
-        "name": "board-max-width",
-        "value": "1350px"
+        "name": "fit-header-max-width",
+        "value": "1010px"
       },
       {
-        "name": "ticket-max-width",
-        "value": "1230px"
+        "name": "fit-stack-max-width",
+        "value": "850px"
       },
       {
-        "name": "pick-panel-max-width",
+        "name": "fit-site-header-max-width",
+        "value": "650px"
+      },
+      {
+        "name": "fit-phone-max-width",
+        "value": "430px"
+      },
+      {
+        "name": "fit-narrow-max-width",
+        "value": "355px"
+      },
+      {
+        "name": "fit-desktop-min-width",
+        "value": "851px"
+      },
+      {
+        "name": "fit-compact-max-height",
+        "value": "805px"
+      },
+      {
+        "name": "fit-short-max-height",
+        "value": "675px"
+      },
+      {
+        "name": "guide-info-max-width",
+        "value": "1100px"
+      },
+      {
+        "name": "guide-catalog-max-width",
+        "value": "860px"
+      },
+      {
+        "name": "board-pick-max-width",
         "value": "1139px"
       },
       {
-        "name": "header-max-width",
-        "value": "1000px"
-      },
-      {
-        "name": "shelf-max-width",
+        "name": "board-shelf-max-width",
         "value": "879px"
       },
       {
-        "name": "brand-text-max-width",
-        "value": "800px"
-      },
-      {
-        "name": "compare-max-width",
-        "value": "700px"
-      },
-      {
-        "name": "toolbar-max-width",
-        "value": "620px"
-      },
-      {
-        "name": "brand-mark-max-width",
+        "name": "window-nav-max-width",
         "value": "590px"
       },
       {
-        "name": "rail-max-height",
-        "value": "800px"
-      },
-      {
-        "name": "header-max-height",
+        "name": "window-header-max-height",
         "value": "690px"
-      },
-      {
-        "name": "stage-max-height",
-        "value": "600px"
       }
     ]
   },
   "components": [
+    {
+      "name": "试衣间主按钮",
+      "kind": "button",
+      "refersTo": "button-fit-primary",
+      "description": "网页和离线手册从这里进入示例搭配台。",
+      "html": "<button type=\"button\" class=\"ds-button-fit-primary\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z\"/><path d=\"M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12\"/><path d=\"M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17\"/></svg>体验搭配台<svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></button>",
+      "css": ".ds-button-fit-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;white-space:nowrap;padding:8px 13px;border:1px solid var(--fit-pine,#19483e);border-radius:10px;background:var(--fit-pine,#19483e);color:var(--pure,#fff);font:550 .895rem/1.4 var(--sans,Segoe UI Variable Text, Segoe UI, Microsoft YaHei UI, Microsoft YaHei, PingFang SC, sans-serif);cursor:pointer;transition:background var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1))),border-color var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1))),color var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1)))}.ds-button-fit-primary:hover:not(:disabled){background:var(--fit-forest,#113c33);border-color:var(--fit-forest,#113c33);color:var(--pure,#fff)}.ds-button-fit-primary:focus-visible{outline:3px solid var(--fit-pine,#19483e);outline-offset:3px}.ds-button-fit-primary:active:not(:disabled){filter:brightness(.94)}.ds-button-fit-primary:disabled{opacity:.45;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-button-fit-primary{transition-duration:.01ms}}@media(min-width:851px) and (max-height:805px){.ds-button-fit-primary{min-height:44px}}@media(max-width:850px){.ds-button-fit-primary{min-height:48px}}"
+    },
+    {
+      "name": "试衣间描边按钮",
+      "kind": "button",
+      "refersTo": "button-fit-default",
+      "description": "在试衣间打开虚拟示例说明。",
+      "html": "<button type=\"button\" class=\"ds-button-fit-default\">关于示例</button>",
+      "css": ".ds-button-fit-default{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;white-space:nowrap;padding:8px 13px;border:1px solid var(--rule-dark,#cfc5b9);border-radius:10px;background:var(--paper,#fffdfa);color:var(--fit-ink,#1e2925);font:550 .895rem/1.4 var(--sans,Segoe UI Variable Text, Segoe UI, Microsoft YaHei UI, Microsoft YaHei, PingFang SC, sans-serif);cursor:pointer;transition:background var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1))),border-color var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1))),color var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1)))}.ds-button-fit-default:hover:not(:disabled){background:var(--faint,#f1ede6);border-color:#aa9c90;color:var(--fit-ink,#1e2925)}.ds-button-fit-default:focus-visible{outline:3px solid var(--fit-pine,#19483e);outline-offset:3px}.ds-button-fit-default:active:not(:disabled){filter:brightness(.94)}.ds-button-fit-default:disabled{opacity:.45;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-button-fit-default{transition-duration:.01ms}}@media(min-width:851px) and (max-height:805px){.ds-button-fit-default{min-height:44px}}@media(max-width:850px){.ds-button-fit-default{min-height:48px}}"
+    },
+    {
+      "name": "同步取景",
+      "kind": "custom",
+      "refersTo": "fit-segmented",
+      "description": "两幅图共用一组选项。换款时“左侧 A”和“右侧 B”也用这一分段样式。",
+      "html": "<div class=\"ds-levels\" role=\"group\" aria-label=\"两边同步查看\"><button type=\"button\" aria-pressed=\"true\" class=\"ds-level\">全身</button><button type=\"button\" aria-pressed=\"false\" class=\"ds-level\">肩背</button><button type=\"button\" aria-pressed=\"false\" class=\"ds-level\">腰腹</button></div>",
+      "css": ".ds-levels{display:inline-flex;gap:3px;padding:3px;border-radius:9px;background:#edece7}.ds-level{appearance:none;background:transparent;border:0;border-radius:7px;padding:5px 16px;min-height:34px;color:#625f58;font:500 .85rem/1.45 var(--sans,Segoe UI Variable Text, Segoe UI, Microsoft YaHei UI, Microsoft YaHei, PingFang SC, sans-serif);cursor:pointer;white-space:nowrap;transition:color var(--brief,160ms var(--ease,cubic-bezier(0.2,0.75,0.23,1))),background-color var(--brief,160ms var(--ease,cubic-bezier(0.2,0.75,0.23,1))),box-shadow var(--brief,160ms var(--ease,cubic-bezier(0.2,0.75,0.23,1)))}.ds-level[aria-pressed=true]{color:var(--fit-forest,#113c33);font-weight:650;background:var(--pure,#fff);box-shadow:0 1px 3px #33271615}.ds-level:focus-visible{outline:3px solid var(--fit-pine,#19483e);outline-offset:3px}.ds-level:active:not(:disabled){filter:brightness(.94)}.ds-level:disabled{opacity:.45;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-level{transition-duration:.01ms}}@media(max-width:1010px){.ds-level{padding-inline:11px}}@media(max-width:850px){.ds-level{min-height:39px;padding:5px 13px;font-size:.84rem}}@media(max-width:430px){.ds-level{min-height:38px;padding:4px 11px}}@media(max-width:355px){.ds-level{padding-inline:8px}}"
+    },
+    {
+      "name": "交换左右款式",
+      "kind": "button",
+      "refersTo": "fit-swap",
+      "description": "嵌在两幅图的题签之间，互换款式并保留 A、B 位置。",
+      "html": "<button type=\"button\" class=\"ds-swap\" aria-label=\"交换左右款式\" title=\"交换左右款式\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M8 3 4 7l4 4\"/><path d=\"M4 7h16\"/><path d=\"m16 21 4-4-4-4\"/><path d=\"M20 17H4\"/></svg></button>",
+      "css": ".ds-swap{display:inline-grid;place-items:center;width:44px;height:44px;padding:0;border-radius:50%;background:var(--pure,#fff);border:1px solid #dbd7cf;color:var(--fit-pine,#19483e);cursor:pointer;transition:color var(--brief,160ms var(--ease,cubic-bezier(0.2,0.75,0.23,1))),background-color var(--brief,160ms var(--ease,cubic-bezier(0.2,0.75,0.23,1))),border-color var(--brief,160ms var(--ease,cubic-bezier(0.2,0.75,0.23,1)))}.ds-swap:hover:not(:disabled){color:var(--wine,#772738);background:var(--fit-tint,#e6eee9);border-color:#a4b5aa}.ds-swap:focus-visible{outline:3px solid var(--fit-pine,#19483e);outline-offset:3px}.ds-swap:active:not(:disabled){filter:brightness(.94)}.ds-swap:disabled{opacity:.45;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-swap{transition-duration:.01ms}}"
+    },
+    {
+      "name": "桌面主导航",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "六项工作区入口，枣红粗字和底线指示当前页。",
+      "html": "<nav class=\"ds-nav\" aria-label=\"主导航\"><button type=\"button\" class=\"ds-route\" aria-current=\"page\">试衣间</button><button type=\"button\" class=\"ds-route\">搭配台</button><button type=\"button\" class=\"ds-route\">衣橱</button><button type=\"button\" class=\"ds-route\">搭配册</button><button type=\"button\" class=\"ds-route\">试穿记录</button><button type=\"button\" class=\"ds-route\">人物</button></nav>",
+      "css": ".ds-nav{display:flex;gap:clamp(12px,2.8vw,54px);height:var(--head,72px);background:var(--paper,#fffdfa);border-bottom:1px solid var(--rule,#e2dbd1);overflow-x:auto}.ds-route{position:relative;flex:none;background:transparent;color:#443d38;border:0;font:500 .95rem/1.45 var(--sans,Segoe UI Variable Text, Segoe UI, Microsoft YaHei UI, Microsoft YaHei, PingFang SC, sans-serif);min-width:46px;padding:0 3px;cursor:pointer;white-space:nowrap;transition:color var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1)))}.ds-route:hover,.ds-route[aria-current]{color:var(--wine,#772738)}.ds-route[aria-current]{font-weight:650}.ds-route[aria-current]::after{content:'';position:absolute;inset:auto 1px 0;height:3px;background:var(--wine,#772738)}.ds-route:focus-visible{outline:3px solid #a85567;outline-offset:-4px}.ds-route:active:not(:disabled){filter:brightness(.94)}.ds-route:disabled{opacity:.45;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-route{transition-duration:.01ms}}@media(max-width:1220px){.ds-nav{gap:23px}}@media(max-width:1010px){.ds-nav{gap:10px}}@media(max-width:1000px){.ds-nav{height:62px}.ds-route{font-size:.89rem}}@media(max-width:590px){.ds-nav{gap:clamp(3px,1vw,6px);justify-content:space-between}.ds-route{min-width:auto;padding-inline:1px;font-size:.8rem}}@media(max-height:690px){.ds-nav{height:58px}}"
+    },
+    {
+      "name": "搭配名称",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "标签保持可见，名称可以直接编辑。",
+      "html": "<label class=\"ds-field\">搭配名称<input class=\"ds-value\" maxlength=\"60\" type=\"text\" placeholder=\"例如，周五去书店\"></label>",
+      "css": ".ds-field{display:flex;flex-direction:column;gap:7px;font:550 .905rem/1.45 var(--sans,Segoe UI Variable Text, Segoe UI, Microsoft YaHei UI, Microsoft YaHei, PingFang SC, sans-serif);color:var(--ink,#272323)}.ds-value{border:1px solid var(--rule-dark,#cfc5b9);border-radius:7px;padding:10px 12px;background:var(--pure,#fff);color:var(--ink,#272323);caret-color:var(--wine,#772738);font:400 .90625rem/1.45 var(--sans,Segoe UI Variable Text, Segoe UI, Microsoft YaHei UI, Microsoft YaHei, PingFang SC, sans-serif);transition:border-color var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1))),box-shadow var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1)))}.ds-value:focus,.ds-value:focus-visible{border-color:var(--wine,#772738);box-shadow:0 0 0 3px #77273817;outline:none}.ds-value:disabled{color:var(--muted,#70675f);background:var(--faint,#f1ede6);cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-value{transition-duration:.01ms}}.ds-value::placeholder{color:#766e67;opacity:1}"
+    },
     {
       "name": "主按钮",
       "kind": "button",
@@ -448,60 +669,12 @@
       "css": ".ds-button-primary{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:8px 16px;border:1px solid var(--wine,#772738);border-radius:7px;background:var(--wine,#772738);color:var(--pure,#fff);font:550 .895rem/1.4 var(--sans,Segoe UI Variable Text, Segoe UI, Microsoft YaHei UI, Microsoft YaHei, PingFang SC, sans-serif);cursor:pointer;transition:background var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1))),border-color var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1))),color var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1)))}.ds-button-primary:hover:not(:disabled){background:var(--wine-dark,#5f1626);border-color:var(--wine-dark,#5f1626);color:var(--pure,#fff)}.ds-button-primary:focus-visible{outline:3px solid #a85567;outline-offset:3px}.ds-button-primary:active:not(:disabled){filter:brightness(.94)}.ds-button-primary:disabled{opacity:.45;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-button-primary{transition-duration:.01ms}}"
     },
     {
-      "name": "描边按钮",
-      "kind": "button",
-      "refersTo": "button-default",
-      "description": "保留当前搭配，便于以后再搭。",
-      "html": "<button type=\"button\" class=\"ds-button-default\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z\"/></svg>保存</button>",
-      "css": ".ds-button-default{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:8px 16px;border:1px solid var(--rule-dark,#cfc5b9);border-radius:7px;background:var(--paper,#fffdfa);color:var(--ink,#272323);font:550 .895rem/1.4 var(--sans,Segoe UI Variable Text, Segoe UI, Microsoft YaHei UI, Microsoft YaHei, PingFang SC, sans-serif);cursor:pointer;transition:background var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1))),border-color var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1))),color var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1)))}.ds-button-default:hover:not(:disabled){background:var(--faint,#f1ede6);border-color:#aa9c90;color:var(--ink,#272323)}.ds-button-default:focus-visible{outline:3px solid #a85567;outline-offset:3px}.ds-button-default:active:not(:disabled){filter:brightness(.94)}.ds-button-default:disabled{opacity:.45;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-button-default{transition-duration:.01ms}}"
-    },
-    {
-      "name": "次要按钮",
-      "kind": "button",
-      "refersTo": "button-quiet",
-      "description": "以较轻的视觉权重呈现可选操作。",
-      "html": "<button type=\"button\" class=\"ds-button-quiet\">浏览示例</button>",
-      "css": ".ds-button-quiet{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:8px 16px;border:1px solid transparent;border-radius:7px;background:transparent;color:var(--soft,#5e5751);font:550 .895rem/1.4 var(--sans,Segoe UI Variable Text, Segoe UI, Microsoft YaHei UI, Microsoft YaHei, PingFang SC, sans-serif);cursor:pointer;transition:background var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1))),border-color var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1))),color var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1)))}.ds-button-quiet:hover:not(:disabled){background:var(--faint,#f1ede6);border-color:transparent;color:var(--ink,#272323)}.ds-button-quiet:focus-visible{outline:3px solid #a85567;outline-offset:3px}.ds-button-quiet:active:not(:disabled){filter:brightness(.94)}.ds-button-quiet:disabled{opacity:.45;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-button-quiet{transition-duration:.01ms}}"
-    },
-    {
       "name": "危险操作按钮",
       "kind": "button",
       "refersTo": "button-danger",
       "description": "二次确认时明确说明将删除的内容。",
       "html": "<button type=\"button\" class=\"ds-button-danger\">删除</button>",
       "css": ".ds-button-danger{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:8px 16px;border:1px solid var(--danger,#a72e2f);border-radius:7px;background:var(--danger,#a72e2f);color:var(--pure,#fff);font:550 .895rem/1.4 var(--sans,Segoe UI Variable Text, Segoe UI, Microsoft YaHei UI, Microsoft YaHei, PingFang SC, sans-serif);cursor:pointer;transition:background var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1))),border-color var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1))),color var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1)))}.ds-button-danger:hover:not(:disabled){background:#8f1b23;border-color:#8f1b23;color:var(--pure,#fff)}.ds-button-danger:focus-visible{outline:3px solid #a85567;outline-offset:3px}.ds-button-danger:active:not(:disabled){filter:brightness(.94)}.ds-button-danger:disabled{opacity:.45;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-button-danger{transition-duration:.01ms}}"
-    },
-    {
-      "name": "图标按钮",
-      "kind": "button",
-      "refersTo": "button-icon",
-      "description": "画布工具使用可读名称标识操作。",
-      "html": "<button class=\"ds-undo\" type=\"button\" aria-label=\"撤销\" title=\"撤销\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.65\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M9 14 4 9l5-5\"/><path d=\"M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5 5.5 5.5 0 0 1-5.5 5.5H11\"/></svg></button>",
-      "css": ".ds-undo{display:inline-grid;place-items:center;width:36px;height:36px;padding:0;border:0;border-radius:7px;color:var(--soft,#5e5751);background:transparent;cursor:pointer;transition:background-color var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1))),color var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1)))}.ds-undo:hover:not(:disabled),.ds-undo[aria-pressed=true]{background:var(--wine-tint,#f6e9e6);color:var(--wine,#772738)}.ds-undo:focus-visible{outline:3px solid #a85567;outline-offset:3px}.ds-undo:active:not(:disabled){filter:brightness(.94)}.ds-undo:disabled{opacity:.45;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-undo{transition-duration:.01ms}}.ds-undo:disabled{opacity:.35}"
-    },
-    {
-      "name": "搭配名称",
-      "kind": "input",
-      "refersTo": "field",
-      "description": "标签保持可见，名称可以直接编辑。",
-      "html": "<label class=\"ds-field\">搭配名称<input class=\"ds-value\" maxlength=\"60\" type=\"text\" value=\"秋日漫步\"></label>",
-      "css": ".ds-field{display:flex;flex-direction:column;gap:7px;font:550 .905rem/1.45 var(--sans,Segoe UI Variable Text, Segoe UI, Microsoft YaHei UI, Microsoft YaHei, PingFang SC, sans-serif);color:var(--ink,#272323)}.ds-value{border:1px solid var(--rule-dark,#cfc5b9);border-radius:7px;padding:10px 12px;background:var(--pure,#fff);color:var(--ink,#272323);caret-color:var(--wine,#772738);font:400 .90625rem/1.45 var(--sans,Segoe UI Variable Text, Segoe UI, Microsoft YaHei UI, Microsoft YaHei, PingFang SC, sans-serif);transition:border-color var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1))),box-shadow var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1)))}.ds-value:focus,.ds-value:focus-visible{border-color:var(--wine,#772738);box-shadow:0 0 0 3px #77273817;outline:none}.ds-value:disabled{color:var(--muted,#70675f);background:var(--faint,#f1ede6);cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-value{transition-duration:.01ms}}"
-    },
-    {
-      "name": "主导航",
-      "kind": "nav",
-      "refersTo": "navigation",
-      "description": "用底线和字重同时标记当前位置。",
-      "html": "<nav class=\"ds-nav\" aria-label=\"主导航\"><button type=\"button\" class=\"ds-route\" aria-current=\"page\">搭配台</button><button type=\"button\" class=\"ds-route\">衣橱</button><button type=\"button\" class=\"ds-route\">搭配册</button><button type=\"button\" class=\"ds-route\">试穿记录</button><button type=\"button\" class=\"ds-route\">人物</button></nav>",
-      "css": ".ds-nav{display:flex;gap:clamp(12px,2.8vw,54px);height:var(--head,72px);background:var(--paper,#fffdfa);border-bottom:1px solid var(--rule,#e2dbd1);overflow-x:auto}.ds-route{position:relative;flex:none;background:transparent;color:#443d38;border:0;font:500 .95rem/1.45 var(--sans,Segoe UI Variable Text, Segoe UI, Microsoft YaHei UI, Microsoft YaHei, PingFang SC, sans-serif);min-width:46px;padding:0 3px;cursor:pointer;white-space:nowrap;transition:color var(--brief,160ms var(--ease,cubic-bezier(0.2, 0.75, 0.23, 1)))}.ds-route:hover,.ds-route[aria-current]{color:var(--wine,#772738)}.ds-route[aria-current]{font-weight:650}.ds-route[aria-current]::after{content:'';position:absolute;inset:auto 1px 0;height:3px;background:var(--wine,#772738)}.ds-route:focus-visible{outline:3px solid #a85567;outline-offset:-4px}.ds-route:active:not(:disabled){filter:brightness(.94)}.ds-route:disabled{opacity:.45;cursor:not-allowed}@media(prefers-reduced-motion:reduce){.ds-route{transition-duration:.01ms}}@media(max-width:1000px){.ds-nav{gap:14px;height:62px}.ds-route{font-size:.89rem}}@media(max-width:590px){.ds-nav{gap:3px;justify-content:space-between}.ds-route{min-width:0;font-size:.81rem}}"
-    },
-    {
-      "name": "衣物标签",
-      "kind": "chip",
-      "refersTo": "tag-label",
-      "description": "展示风格等已有属性。",
-      "html": "<span class=\"ds-tag\">通勤</span>",
-      "css": ".ds-tag{display:inline-flex;align-items:center;min-height:28px;padding:4px 9px;border:1px solid transparent;border-radius:5px;background:#f3eee6;color:var(--soft,#5e5751);font:400 .8rem/1.4 var(--sans,Segoe UI Variable Text, Segoe UI, Microsoft YaHei UI, Microsoft YaHei, PingFang SC, sans-serif);overflow-wrap:anywhere}"
     },
     {
       "name": "衣橱单品",
@@ -521,39 +694,40 @@
     }
   ],
   "narrative": {
-    "northStar": "衣帽间的寄衣牌",
-    "overview": "在映衣间，用户可以把常穿的裤子和鞋留在画布上，只换一件外套。暖白纸面衬出衣物轮廓，枣红标出当前选择。画布旁的编号与清单里的色票一一对应，方便从整套搭配找到具体单品。\n\n搭配名称用宋体，换款、保存和试穿等操作用简短的中文动词。平铺图旁保留原款和新款的缩略图，看过差别再决定还原或另存。",
+    "northStar": "同尺度试衣画册",
+    "overview": "左右两幅竖图定格在同一个人迈步的瞬间。左边穿短袖，右边换外套，一眼就能看出下摆落在哪里、腰侧的布料怎样垂下。两图之间留一道暖白窄缝，款名紧跟各自的照片，交换键居于两个款名之间。\n\n同一组对照保留人物自然的身形和姿势。大码坐姿看腰腹的褶皱，圆肩前倾时看抬手后衣摆提起多少，站立时看肩缝和自然肩线的关系。说明只写值得观察的衣物细节，不给体态打分。",
     "keyCharacteristics": [
-      "单品图保留原色和长宽比，示例衣物与个人衣橱分开标明。",
-      "编号负责配对，色票取自单品，名称补足颜色无法表达的信息。",
-      "选中、锁定和焦点各有标记，缩小窗口后仍能挑衣、保存和准备试穿。"
+      "同一角度、等宽双图、同步取景，手机上也能同时看到两款。",
+      "A、B 标明左右位置，松绿外圈和加重的款名提示接下来会换哪一边。",
+      "画面旁写明图像来源。示例标出 AI，个人对照标出已导回的图片。"
     ],
     "rules": [
       {
-        "name": "编号配对",
-        "section": "colors",
-        "body": "画布编号和清单色票共用单品序号。色票显示衣物本色，选中状态交给边框、勾选和行底色。"
+        "name": "The 选中标记 Rule",
+        "body": "让强调色落在外圈、字母和款名上，衣服保留原色。A 和 B 都有对应款式，只有待替换的一边显示松绿外圈。",
+        "section": "colors"
       },
       {
-        "name": "标题与操作分工",
-        "section": "typography",
-        "body": "品牌和搭配名保留宋体笔画，工具、表单和状态说明用无衬线体。"
+        "name": "The 款名跟图 Rule",
+        "body": "款名始终跟随所在侧的照片。手机隐藏图注里重复的字母，保留图上字母、换侧按钮和衣物小样上的对应标记。",
+        "section": "typography"
       },
       {
-        "name": "阴影跟随轮廓",
-        "section": "elevation",
-        "body": "衣物的投影沿透明边缘展开。固定栏用细线分隔，浮动工具和对话框才需要整块投影。"
+        "name": "The 同步取景 Rule",
+        "body": "两边共用一个取景状态。切换肩背或腰腹时同时改变放大倍数和取景中心，落座与抬手各有自己的取景位置。核对两侧的肩缝或下摆时，不需要分别调节画面。",
+        "section": "elevation"
       }
     ],
     "dos": [
-      "让用户能凭同一个编号从平铺图找到清单里的单品，再核对名称和色样。",
-      "把原款、当前款和还原操作放在一起，保留另存搭配的入口。",
-      "给纯图标按钮提供可读名称，键盘操作时显示焦点。"
+      "Do 在两侧保留相同的取景和尺度，交换款式后核对图注与小样上的 A、B 是否仍然对应。",
+      "Do 用具体的动作提示观察衣物，例如坐下时看腰侧褶皱，抬手时看衣摆的变化。",
+      "Do 给横滑换款保留可点选的替代方式，让键盘焦点与当前选中项都能辨认。",
+      "Do 把图像来源放在场景名旁，区分 AI 虚拟示例、本人参考和已导回的图片。"
     ],
     "donts": [
-      "不要用界面强调色覆盖衣物原色，或只靠颜色区分选中项。",
-      "不要给无对应对象的标题和步骤添加寄衣牌编号。",
-      "不要把本机平铺或照片比色标成上身效果，也不要把手动导出写成自动生图。"
+      "Don't 不要为了显瘦而收窄身形、拉直圆肩或抹平自然的肩高差。",
+      "Don't 不要让手机上的两幅试衣图分到上下两屏，也不要单独放大一侧来突出某件衣服。",
+      "Don't 不要把平铺图或预制示例当作尺码与合身保证，也不要把手动导出、导回写成自动生图。"
     ]
   }
 }

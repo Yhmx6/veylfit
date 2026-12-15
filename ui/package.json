@@ -1,6 +1,6 @@
 {
   "name": "veylfit-studio",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "映衣间本机搭配工作室",
   "private": true,
   "license": "SEE LICENSE IN ../LICENSE",
@@ -11,6 +11,8 @@
     "guide": "node guide.mjs",
     "demo": "node guide.mjs --site",
     "showcase": "node art/showcase.mjs",
+    "check:fitting": "node checks/fitting.mjs",
+    "portraits": "node art/portraits.mjs",
     "format": "prettier --write src art/*.mjs checks/*.mjs build.mjs guide.mjs",
     "art": "node art/render.mjs",
     "smoke": "node checks/workspace.mjs"

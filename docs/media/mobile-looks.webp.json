@@ -1,0 +1,3 @@
+{
+  "prompt": "三个 390 × 950 浏览器视口的实截图并排。使用 ui/checks/fitting.mjs 在公开版依次点选和滑动，保留原像素与文字。 人像和服装是 OpenAI Imagegen 合成的虚构示例，源图与提示词见 src/veylfit/studio_assets/portraits/。"
+}

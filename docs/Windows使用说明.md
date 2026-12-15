@@ -1,12 +1,25 @@
 # 映衣间 · Windows 使用说明
 
-搭配工作室 v0.3.0　|　Windows 10 / 11 x64　|　未签名测试版
+同角度试穿对照 v0.3.1　|　Windows 10 / 11 x64　|　未签名测试版
 
-[下载与校验](https://github.com/Yhmx6/veylfit/releases/tag/v0.3.0) · [只试示例衣橱](https://github.com/Yhmx6/veylfit/releases/download/v0.3.0/Veylfit-Guide-0.3.0.html) · [个人资料的保存范围](隐私与资产边界.md)
+[下载与校验](https://github.com/Yhmx6/veylfit/releases/tag/v0.3.1) · [离线看试穿示例](https://github.com/Yhmx6/veylfit/releases/download/v0.3.1/Veylfit-Guide-0.3.1.html) · [个人资料的保存范围](隐私与资产边界.md)
 
-## 第一次打开，先换一件外套
+## 第一次打开，先看同一个人换两件衣服
 
-打开映衣间时，如果还没有个人衣物和草稿，你会看到“秋日漫步”。试着从左边挑另一件外套。右边对应的 01 号色票会更新，底部留着原款和当前款。
+打开「试衣间」。没有导回图时，先看到走在街头的大码男士，左边穿短袖，右边加了一件外套。选「落座」看衣摆与腰腹，选「抬手」看肩背，或选「站立」看整体比例。四组人物与服装都是预制的 AI 示例。
+
+![Windows 试衣间首页，选择同一个动作下想比较的两款](media/fitting.webp)
+
+1. 点「左侧 A」或「右侧 B」，再点希望换上的款式。也可以直接在对应的图片上左右滑动。选择另一边已经穿着的衣服时，两款会互换。
+2. 点「肩背」或「腰腹」让两边同步放大，点「全身」或按 Esc 恢复。点两张图之间的箭头交换左右。
+3. 点「建立我的形象」进入人物页。可以选「直接使用全身照」或进行精细建档。已有照片或确认形象时可从「选择衣物」进入搭配台。也可以直接「打开档案」，再点顶部「试衣间」。
+4. 档案里有导回图时，试衣间按最近一项有结果的任务展示同一张人物底图、相同参考角度下的结果。可以选择本人参考和任一结果，也可比较两张结果。点「查看试穿记录」核对选中的结果。其他底图和角度请在「试穿记录」里查找。
+
+[手机浏览器体验](https://yhmx6.github.io/veylfit/)和离线手册只提供示例，不需要输入 API 密钥。个人图片仍在 Windows 版中自行导出、生成并导回。肩背和腰腹的放大只改变观看范围，照片本身不会被修改。
+
+## 搭配台里，换一件试试
+
+点顶部「搭配台」。如果还没有个人衣物和草稿，你会看到“秋日漫步”。试着从左边挑另一件外套。右边对应的 01 号色票会更新，底部留着原款和当前款。
 
 ![搭配台中正在比较卡其短风衣与酒红飞行夹克，裤子和鞋保持固定](media/board.webp)
 
@@ -18,7 +31,7 @@
 
 ## 安装或从旧版升级
 
-- 从[本版发布页](https://github.com/Yhmx6/veylfit/releases/tag/v0.3.0)下载 `Veylfit-Setup-0.3.0-windows-x64.exe` 和 `SHA256SUMS.txt`，核对摘要。安装程序没有代码签名，Windows 可能提示未知发布者。若文件来源或校验值不符，请停止安装。
+- 从[本版发布页](https://github.com/Yhmx6/veylfit/releases/tag/v0.3.1)下载 `Veylfit-Setup-0.3.1-windows-x64.exe` 和 `SHA256SUMS.txt`，核对摘要。安装程序没有代码签名，Windows 可能提示未知发布者。若文件来源或校验值不符，请停止安装。
 - 先退出正在运行的映衣间。保留旧档案副本，再运行安装程序，为当前 Windows 用户安装。无需另装 Python、Node.js 或 MakeHuman。
 - 新工作区依赖 [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/)。如果无法启动，请检查运行时。可从开始菜单打开“映衣间 · 经典界面”使用旧版建档和单件流程。
 - “映衣间 · 使用说明”打开随包的离线试搭手册。手册只用示例，关闭标签页前请导出想要的图卡。
@@ -26,7 +39,7 @@
 在下载目录中用 PowerShell 核对安装包。
 
 ```powershell
-Get-FileHash -Algorithm SHA256 -LiteralPath ./Veylfit-Setup-0.3.0-windows-x64.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath ./Veylfit-Setup-0.3.1-windows-x64.exe
 ```
 
 ## 把手边的衣服放进衣橱

@@ -1,0 +1,91 @@
+{
+  "version": "0.3.1",
+  "date_local": "2026-12-15",
+  "platform": "Windows 10 x64, build 19045",
+  "python": "3.12.16",
+  "webview2_runtime": "159.0.4402.55",
+  "inno_setup": "6.7.3",
+  "unit": {
+    "measurements": 4,
+    "studio": 5,
+    "passed": 9,
+    "failed": 0
+  },
+  "demo": {
+    "url": "https://yhmx6.github.io/veylfit/",
+    "branch": "codex/veylfit-demo",
+    "local_build_sha256": "41d65ac780b9c597be31eac5894a8da577523c00f492470ccb5bad850ecca1c0",
+    "figures": 4,
+    "poses": [
+      "走路",
+      "落座",
+      "抬手取书",
+      "自然站立"
+    ],
+    "garment_examples": 12,
+    "artwork": "OpenAI Imagegen",
+    "checked_viewports": [
+      "1440x900",
+      "970x620",
+      "390x844",
+      "390x950"
+    ],
+    "touch_swipe": true,
+    "comparison_swap": true,
+    "paired_zoom": true,
+    "manual": true,
+    "board_roundtrip": true
+  },
+  "desktop": {
+    "reference_and_imported_result": "synthetic",
+    "return_to_result": true,
+    "isolated_self_test": true,
+    "classic_entry": true,
+    "local_cutout_runtime": true,
+    "synthetic_profile_roundtrip": true,
+    "packed_studio_capture_matches_source": true
+  },
+  "offline_guide": {
+    "requests": 0,
+    "comparison_png_exported": true
+  },
+  "installation": {
+    "isolated_exit": 0,
+    "isolated_uninstall_exit": 0,
+    "external_fixture_preserved": true,
+    "upgrade_from": "0.3.0",
+    "upgrade_exit": 0,
+    "common_assets": 81,
+    "checked_start_menu_links": 3,
+    "distribution_files_checked": 144,
+    "third_party_notice_files": 101
+  },
+  "downloads": [
+    {
+      "name": "Veylfit-Setup-0.3.1-windows-x64.exe",
+      "bytes": 107789855,
+      "sha256": "49b5edc140e819e825a58a8ca1d6eb908881e1d5e5d608b63fc538dd816c9d2f"
+    },
+    {
+      "name": "Veylfit-Guide-0.3.1.html",
+      "bytes": 4862781,
+      "sha256": "8a7064bf0542f9a3e1fd57fbb9be3c5153e12bc283ef34219443c67f1325cdf1"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "bytes": 193,
+      "sha256": "85d2e7a8116ef4c33c1df4afcc42b07cfd4a6dc237c3b085298f20307c91ea3d"
+    }
+  ],
+  "code_signed": false,
+  "user_try_on_api_called": false,
+  "private_user_data_used": false,
+  "assessments_deferred": [
+    "phone hardware",
+    "long-running stability",
+    "high-volume tests",
+    "real-user likeness",
+    "real-garment fidelity",
+    "size accuracy"
+  ]
+}

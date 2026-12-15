@@ -37,7 +37,7 @@ type Prompt = {
 
 function useController(initial: Initial) {
   const [data, setData] = useState(initial)
-  const [page, setPage] = useState<Route>('board')
+  const [page, setPage] = useState<Route>('fitting')
   const [personTab, setPersonTab] = useState<PersonTab>('overview')
   const [overlay, show] = useState<Overlay>(null)
   const [focus, setFocus] = useState<Slot | null>(null)

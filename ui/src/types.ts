@@ -1,7 +1,7 @@
 export type Category = 'top' | 'outer' | 'bottom' | 'dress' | 'shoes' | 'bag' | 'extra' | 'other' | 'set'
 export type Slot = Exclude<Category, 'other'> | 'mid' | 'extra2'
 export type Source = 'closet' | 'person' | 'staging' | 'shape'
-export type Route = 'board' | 'closet' | 'collection' | 'history' | 'person'
+export type Route = 'fitting' | 'board' | 'closet' | 'collection' | 'history' | 'person'
 export type Size = 128 | 320 | 640 | 960 | 1600 | 2400
 export type Review = 'pass' | 'pending' | 'issue'
 export type View = 'front' | 'side' | 'oblique' | 'photo'

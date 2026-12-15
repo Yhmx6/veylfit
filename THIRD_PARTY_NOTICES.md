@@ -19,6 +19,7 @@ U²-NetP 使用 [rembg 公开发布的 ONNX 权重](https://github.com/danielgat
 - 展示字体 **Veylfit Display** 是从 [Noto Serif SC](https://github.com/google/fonts/tree/main/ofl/notoserifsc) 制作并重新命名的标题子集。上游字体包含 Adobe 版权声明，随附 [SIL Open Font License 1.1](licenses/studio/notoserifsc/OFL.txt)。子集保留该许可和字体中的上游声明。[制作脚本](ui/art/subset_font.py)记录上游文件校验值、字形范围和变体轴调整。字体嵌入本机界面和单文件手册，不安装系统字体。
 - [Microsoft.Web.WebView2 1.0.4402.50](https://www.nuget.org/packages/Microsoft.Web.WebView2/1.0.4402.50) 提供 WinForms、Core 和 x64 Loader。保留 [Microsoft 许可](licenses/studio/webview2/LICENSE.txt) 与 [NOTICE](licenses/studio/webview2/NOTICE.txt)。Edge WebView2 Runtime 由系统单独提供。安装包不重新分发浏览器运行时。
 - `ui/art/` 的衣物与标识由本项目绘制。29 件插画对应的原始符号和生成脚本记在同名 `.webp.json` 中。三张已有体型手绘选项图为项目通用示意。示例衣物、界面截图和演示手册未使用真人照片或第三方商品照。
+- `src/veylfit/studio_assets/portraits/` 中的四组三联着装图与一张服装图由 OpenAI Imagegen 为本项目合成。人物均为虚构成年人。每份 WebP 旁附同名 JSON，记录来源与生成提示词。封面和试衣间界面实截图使用这些素材，只演示款式对照，不代表真人实测。
 
 ## 构建与分发
 

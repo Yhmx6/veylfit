@@ -1,4 +1,4 @@
-#define AppVersion "0.3.0"
+#define AppVersion "0.3.1"
 [Setup]
 AppId={code:VeylfitId}
 AppName=映衣间 · Veylfit
@@ -41,7 +41,7 @@ Name: "en"; MessagesFile: "compiler:Default.isl"
 
 [Messages]
 zhcn.WelcomeLabel1=欢迎使用映衣间
-zhcn.WelcomeLabel2=把衣橱里的单品组合起来，换一件，比一比，再决定要不要试穿。%n%n即将安装映衣间 {#AppVersion}。衣橱、档案和照片由你保管。生图需要手动交接，软件不会替你上传。%n%n新版工作区使用 Microsoft Edge WebView2 运行时。也可以从开始菜单打开经典界面。
+zhcn.WelcomeLabel2=按自己的样子试衣。走路、坐下、伸手取书，看看换一件衣服有什么不同。%n%n即将安装映衣间 {#AppVersion}。可先体验虚拟示例，再用自己的照片和衣橱。生图需要手动交接，软件不会替你上传。%n%n工作区使用 Microsoft Edge WebView2 运行时。也可以从开始菜单打开经典界面。
 
 [CustomMessages]
 zhcn.OpenApp=打开映衣间

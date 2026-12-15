@@ -1,10 +1,10 @@
 import React, { useState, useEffect } from 'react'
 import { createRoot } from 'react-dom/client'
+import './styles.css'
 import { App } from './App'
 import { Provider } from './state'
 import type { Initial } from './types'
 import { call, message } from './bridge'
-import './styles.css'
 
 class ErrorBoundary extends React.Component<{ children: React.ReactNode }, { error: boolean }> {
   state = { error: false }

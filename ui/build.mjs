@@ -13,7 +13,7 @@ await build({
   minify: true,
   sourcemap: false,
   target: 'chrome109',
-  loader: { '.svg': 'dataurl', '.woff2': 'dataurl' },
+  loader: { '.svg': 'dataurl', '.woff2': 'dataurl', '.webp': 'dataurl' },
   platform: 'browser',
   format: 'iife',
   legalComments: 'inline',

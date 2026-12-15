@@ -68,6 +68,7 @@ ui/.cache/
 # Only the checked distribution model, self-authored sample art and redacted UI captures.
 !src/veylfit/studio_assets/u2netp.onnx
 !src/veylfit/studio_assets/pieces/*.webp
+!src/veylfit/studio_assets/portraits/*.webp
 !docs/media/*.webp
 !docs/media/*.png
 !docs/media/*.gif

@@ -44,6 +44,7 @@ import type { Category, Look, Piece, Slot } from './types'
 import logo from '../art/mark.svg'
 import './styles.css'
 import './guide.css'
+import { Fitting, scenes } from './Fitting'
 
 const content = JSON.parse(document.getElementById('guide-data')!.textContent!) as {
   samples: Piece[]
@@ -59,8 +60,24 @@ const original = starter(samples)
 const release = 'https://github.com/Yhmx6/veylfit/releases/tag/v' + version
 const chapters = [
   {
+    title: '看上身',
+    intro: '用自己舒服的姿势试衣。大码、圆肩、左右肩高不同，都值得好好看一看。',
+    steps: [
+      ['先选一个动作', '选走路、落座、抬手或站立。每组都是同一个虚拟人物在同一视角下的三套穿着。'],
+      [
+        '留下喜欢的一边',
+        '选左侧 A 或右侧 B，点下方的衣服。也可以在对应的图片上左右滑动。点两张图之间的箭头可交换左右。',
+      ],
+      ['看肩线和衣摆', '点「肩背」或「腰腹」，两边会一起放大。点「全身」回到原来的画面。'],
+      [
+        '换成自己的照片',
+        '网页和离线版仅提供预制示例。使用 Windows 版时，点「建立我的形象」选择全身照或精细建档。自行生图后导回，可以与同一张参考照对照。',
+      ],
+    ],
+  },
+  {
     title: '挑衣服',
-    intro: '先用本机画布做决定，再考虑要不要生成上身照。',
+    intro: '看到想买的衣服，可以从商品截图开始。',
     steps: [
       [
         '把衣服放进来',
@@ -149,15 +166,15 @@ function Manual({ close }: { close: () => void }) {
   const chapter = chapters[step]
   return (
     <Modal
-      title="Windows 版使用指引"
-      subtitle="从放进第一件衣服，到取回之前那套。"
+      title="映衣间使用指引"
+      subtitle="试试同角度对照，或了解如何在 Windows 版使用自己的照片和衣物。"
       onClose={close}
       className="manual-modal"
       layout="wide"
       footer={
         <>
           <button className="button quiet left" onClick={close}>
-            {content.showcase ? '回到示例衣橱' : '回到离线试搭'}
+            返回
           </button>
           {step > 0 && (
             <button className="button" onClick={() => pick(step - 1)}>
@@ -180,7 +197,16 @@ function Manual({ close }: { close: () => void }) {
     >
       <div className="manual-grid">
         <aside>
-          <Paper look={looks[step]} size={640} />
+          {step === 0 ? (
+            <div
+              className="guide-fitting-example"
+              style={{ backgroundImage: 'url(' + scenes[0].img + ')' }}
+              role="img"
+              aria-label="走路时对照短袖和工装外套"
+            />
+          ) : (
+            <Paper look={looks[step - 1]} size={640} />
+          )}
           <h3>{chapter.title}</h3>
           <p>{chapter.intro}</p>
         </aside>
@@ -204,6 +230,7 @@ function Manual({ close }: { close: () => void }) {
   )
 }
 function Guide() {
+  const [showcase, showFitting] = useState(true)
   const [look, set] = useState<Look>(original.look)
   const [ref, keep] = useState<Look>(original.base!)
   const [filter, select] = useState<Category>('outer')
@@ -302,7 +329,7 @@ function Guide() {
   }
   useEffect(() => {
     const key = (e: KeyboardEvent) => {
-      if (modal || pending) return
+      if (modal || pending || showcase) return
       if (e.key === 'Escape') {
         openRail(false)
         choose(null)
@@ -332,6 +359,65 @@ function Guide() {
     }
   }
   const edit = { active: focus, pick: choose, commit: update, remove, toggle, help: notify }
+  if (showcase)
+    return (
+      <div className="fitting-site">
+        <header className="show-header">
+          <div className="brand">
+            <img src={logo} alt="" />
+            <span className="brand-name">
+              <strong>映衣间</strong>
+              <small>VEYLFIT</small>
+            </span>
+          </div>
+          <span className="show-version">
+            {content.showcase ? '试穿体验' : '离线手册'}　/　{version}
+          </span>
+          <div className="row show-top-tools">
+            <a
+              className="text-action quiet repo"
+              href="https://github.com/Yhmx6/veylfit"
+              target="_blank"
+              rel="noreferrer"
+            >
+              GitHub <ArrowUpRight size={15} />
+            </a>
+            <button className="text-action" onClick={() => open('manual')}>
+              <BookOpen size={17} />
+              使用指引
+            </button>
+            <a className="button primary" href={release} target="_blank" rel="noreferrer">
+              <MonitorDown size={18} />
+              Windows 版
+            </a>
+          </div>
+        </header>
+        <Fitting>
+          <button className="button primary" onClick={() => showFitting(false)}>
+            <Layers />
+            体验搭配台
+            <ArrowRight />
+          </button>
+          <button className="button" onClick={() => open('license')}>
+            关于示例
+          </button>
+        </Fitting>
+        {modal === 'manual' && <Manual close={() => open(null)} />}
+        {modal === 'license' && (
+          <Modal title="关于这些试穿图" className="text-modal" onClose={() => open(null)}>
+            <p>
+              四组着装人物和对应服装是为映衣间制作的 AI
+              虚拟示例，均为虚构成年人。可以切换左右两款、交换位置，或同步放大看肩背和腰腹。这些预制图只演示如何比较穿搭，无法证明真实身材还原度和尺码是否合适。
+            </p>
+            <p>
+              网页和离线手册不读取私人照片、不接受 API 密钥。本人建模与导回试穿图请使用 Windows
+              版。正式试穿继续由用户手动交接生图素材。
+            </p>
+            <pre>{content.notices}</pre>
+          </Modal>
+        )}
+      </div>
+    )
   return (
     <div className="showroom">
       <header className="show-header">
@@ -342,9 +428,10 @@ function Guide() {
             <small>VEYLFIT</small>
           </span>
         </div>
-        <span className="show-version">
-          {content.showcase ? '示例衣橱' : '离线试搭'}　/　{version}
-        </span>
+        <button className="text-action" onClick={() => showFitting(true)}>
+          <ChevronLeft size={16} />
+          试衣间
+        </button>
         <div className="row show-top-tools">
           <button className="text-action" onClick={() => open('manual')}>
             <BookOpen size={17} />

@@ -62,5 +62,61 @@
   "docs/media/scenes.webp.json": {
     "bytes": 150,
     "sha256": "bc25118cd720dfd678fec33cd5553df7faadaa62aefe3d2ae882493c54742092"
+  },
+  "docs/media/cover-looks.webp": {
+    "bytes": 545020,
+    "sha256": "4b335d422994ce251f2aa056113b850f14c1c303a0dea781a34ff630f08709ec"
+  },
+  "docs/media/cover-looks.webp.json": {
+    "bytes": 268,
+    "sha256": "eec5a9ef75a324b1129b24f98d822269a736df2b8932f1688a4b0651e21ff2e3"
+  },
+  "docs/media/mobile-looks.webp": {
+    "bytes": 598774,
+    "sha256": "023e60d5641308f2464306bc12e47167fc169e3940959cf34378da2f3fe96825"
+  },
+  "docs/media/mobile-looks.webp.json": {
+    "bytes": 286,
+    "sha256": "443cd7cd16f355c406530bf46850de5b3c6061640efde8a0b836ead5406c1c34"
+  },
+  "docs/media/fitting.webp": {
+    "bytes": 769748,
+    "sha256": "50de0f5c5a77cc6cee33b20e62df374b79ff708678c97d2da6a24e003bda3984"
+  },
+  "docs/media/fitting.webp.json": {
+    "bytes": 256,
+    "sha256": "8efa6a01a1aae90318f7db80f2c24742e6283499e7bc2d4ba53e81b00fb929c6"
+  },
+  "docs/media/cafe-demo.webp": {
+    "bytes": 592492,
+    "sha256": "f359885d3614d51ce1b4ceec9f1a562f1da96f057b804d9925d2c354a6c76788"
+  },
+  "docs/media/cafe-demo.webp.json": {
+    "bytes": 287,
+    "sha256": "35153dc5b9fbe3f76166f67a6ff08a8a05d130684e98ee13fa1e9ab39fc65385"
+  },
+  "docs/media/books-demo.webp": {
+    "bytes": 548082,
+    "sha256": "4d5be61b4ddff0529f657ab4d0cb122253e1b631734bbe1f49bdea42b8bae097"
+  },
+  "docs/media/books-demo.webp.json": {
+    "bytes": 290,
+    "sha256": "db12625e3e9cb504030754928f51da102ce1c2125db3bf1df8cf832f28c01a34"
+  },
+  "docs/media/shoulder-demo.webp": {
+    "bytes": 463510,
+    "sha256": "f6117bfdcd61340c1c8d30f5a2f8339c758b51c55a01b9c003fe1dd681624e47"
+  },
+  "docs/media/shoulder-demo.webp.json": {
+    "bytes": 278,
+    "sha256": "bdc0311dc1175f11249a2dd3e3bf1baaedd674ffa990c6ebd35f7526c39cd742"
+  },
+  "docs/media/studio-demo.webp": {
+    "bytes": 471402,
+    "sha256": "1f22cc4f8d380322dc96594caddf8e24c052bf634b41f7dacf8ac41dced6c97e"
+  },
+  "docs/media/studio-demo.webp.json": {
+    "bytes": 281,
+    "sha256": "31529c119e52213805195d3786ca849e3778d6a41cf46a55cd5e56bb378d2040"
   }
 }

@@ -282,5 +282,45 @@
   "studio_assets/veylfit-display.woff2": {
     "sha256": "55177012226d2ac3952bb7f019851c32569dbb02ad65111309f2aba5cc84dbaa",
     "bytes": 178664
+  },
+  "studio_assets/portraits/walk.webp": {
+    "sha256": "50b0c6e332ed0f7150766fda16950a7b97e6a2956dbff9e1c4cc72e8f33bf848",
+    "bytes": 249622
+  },
+  "studio_assets/portraits/walk.webp.json": {
+    "sha256": "65542ea76cb5547a9623d6e172fb3964fc398ed0b8266b750f2327ddf27cb6d1",
+    "bytes": 2921
+  },
+  "studio_assets/portraits/cafe.webp": {
+    "sha256": "a064b6936a08ea42f755948a8577243e26f958a9f22f571173d0d1ab9270cb49",
+    "bytes": 301852
+  },
+  "studio_assets/portraits/cafe.webp.json": {
+    "sha256": "8b46b80278f6c61f5d9397291117beb6da15f28598a5192bb0916708203be4a9",
+    "bytes": 2717
+  },
+  "studio_assets/portraits/books.webp": {
+    "sha256": "d5fd91b09d3caf83a802e9ddeb9e71fa63584648977e41e5c12ab56f8c05d347",
+    "bytes": 231994
+  },
+  "studio_assets/portraits/books.webp.json": {
+    "sha256": "4dbf4014d7d35092924e97e2a61ffb273cd158b7f0f90f5abc315855243ca111",
+    "bytes": 2425
+  },
+  "studio_assets/portraits/studio.webp": {
+    "sha256": "76949fe62ea280e4bcd60379d0ec7a6f2fce991cf9d0e30b8a3754231457a6cd",
+    "bytes": 161218
+  },
+  "studio_assets/portraits/studio.webp.json": {
+    "sha256": "94ce9d4d867e6500e996cf0e658ba62b35344fb7594e115a0e2b6e59369e2096",
+    "bytes": 2789
+  },
+  "studio_assets/portraits/pieces.webp": {
+    "sha256": "3ca05032eeea4d4e32b704707cb441ab5c7e5554b1ee74655f77ec1282c633a5",
+    "bytes": 218686
+  },
+  "studio_assets/portraits/pieces.webp.json": {
+    "sha256": "43bc2724358e39579d73106953822544813713fbb725d6f094c6785c473cbd7f",
+    "bytes": 2455
   }
 }

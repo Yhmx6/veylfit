@@ -234,7 +234,28 @@
 }
 .manual-grid .page-tabs {
   justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 5px;
   border-bottom: 1px solid var(--rule);
+}
+.manual-grid .page-tabs button {
+  padding-inline: 6px;
+}
+.guide-fitting-example {
+  width: min(100%, 43dvh);
+  align-self: center;
+  aspect-ratio: 1114/941;
+  background-size: 150% 100%;
+  border-radius: 10px;
+}
+@media (max-width: 650px) {
+  .guide-fitting-example {
+    width: min(100%, 29dvh);
+  }
+  .manual-grid .page-tabs button {
+    font-size: 0.84rem;
+    padding-inline: 2px;
+  }
 }
 .manual-grid p {
   font-size: 0.9rem;
